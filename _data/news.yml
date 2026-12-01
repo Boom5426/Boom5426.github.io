@@ -3,6 +3,11 @@
 
 - date: "2026.11"
   en: >-
+    🎉 <strong>MVCBench</strong> published online in <em>Nature Communications</em> on November 30. <a href="https://www.nature.com/articles/s41467-026-80303-3">Paper</a> · <a href="https://qsong-github.github.io/MVCBench/">Project</a>
+  zh: >-
+    🎉 <strong>MVCBench</strong> 于 11 月 30 日在 <em>Nature Communications</em> 在线发表。<a href="https://www.nature.com/articles/s41467-026-80303-3">论文</a> · <a href="https://qsong-github.github.io/MVCBench/">项目</a>
+- date: "2026.11"
+  en: >-
     🧠 <strong>WeightCode</strong> released its paper, code, data and executable weight programs. <a href="https://github.com/Gen-Verse/WeightCode">Code</a> · <a href="https://github.com/Gen-Verse/WeightCode/blob/main/assets/WeightCode.pdf">Paper</a>
   zh: >-
     🧠 <strong>WeightCode</strong> 已公开论文、代码、数据和可重执行权重程序。<a href="https://github.com/Gen-Verse/WeightCode">代码</a> · <a href="https://github.com/Gen-Verse/WeightCode/blob/main/assets/WeightCode.pdf">论文</a>
@@ -11,11 +16,6 @@
     🔁 <strong>WeightLoop</strong> preprint released on <a href="https://arxiv.org/abs/2611.07319">arXiv</a>: weight-space programming driven by experimental feedback (co-author).
   zh: >-
     🔁 <strong>WeightLoop</strong> 预印本发布于 <a href="https://arxiv.org/abs/2611.07319">arXiv</a>：由实验反馈驱动的权重空间编程（合作作者）。
-- date: "2026.10"
-  en: >-
-    🎉 <strong>MVCBench</strong> was <strong>accepted in principle</strong> by <em>Nature Communications</em>. <a href="https://qsong-github.github.io/MVCBench/">Project</a> · <a href="https://www.biorxiv.org/content/10.64898/2026.04.22.720110v1">Preprint</a>
-  zh: >-
-    🎉 <strong>MVCBench</strong> 获 <em>Nature Communications</em> <strong>原则性接收</strong>。<a href="https://qsong-github.github.io/MVCBench/">项目</a> · <a href="https://www.biorxiv.org/content/10.64898/2026.04.22.720110v1">预印本</a>
 - date: "2026.09"
   en: >-
     🎯 Released <strong>VCDesign</strong>, a framework for finite-budget intervention design in virtual cells. <a href="https://boom5426.github.io/VCDesign-CED/">Project</a> · <a href="https://github.com/Boom5426/VCDesign-CED">Code</a>
