@@ -3,7 +3,7 @@
 
 <h3 class="pub-group">{% if include.lang == "zh" %}已发表与即将发表{% else %}Published &amp; in press{% endif %}</h3>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-b">(b) Response Prediction · Multimodal Benchmark</div><a class="paper-figure-link" href="{{ '/images/MVCBench.png' | relative_url }}" target="_blank" rel="noopener" title="View full-size figure"><picture><source srcset="{{ '/images/MVCBench.webp' | relative_url }}" type="image/webp"><img src="{{ '/images/MVCBench.png' | relative_url }}" alt="MVCBench: benchmarking drug-molecular and gene representations for drug-induced virtual cell phenotypes" width="800" height="741" loading="lazy" decoding="async"></picture></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-c">AI for Biology · Multimodal Benchmark</div><a class="paper-figure-link" href="{{ '/images/MVCBench.png' | relative_url }}" target="_blank" rel="noopener" title="View full-size figure"><picture><source srcset="{{ '/images/MVCBench.webp' | relative_url }}" type="image/webp"><img src="{{ '/images/MVCBench.png' | relative_url }}" alt="MVCBench: benchmarking drug-molecular and gene representations for drug-induced virtual cell phenotypes" width="800" height="741" loading="lazy" decoding="async"></picture></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes](https://www.nature.com/articles/s41467-026-80303-3)
@@ -16,7 +16,7 @@
 
 </div></div>
 
-<div class='paper-box' id='phenoprofiler'><div class='paper-box-image'><div><div class="badge stage-a">(a) Cellular State · Image-based Profiling</div><a class="paper-figure-link" href="{{ '/images/PhenoProfiler.png' | relative_url }}" target="_blank" rel="noopener" title="View full-size figure"><picture><source srcset="{{ '/images/PhenoProfiler.webp' | relative_url }}" type="image/webp"><img src="{{ '/images/PhenoProfiler.png' | relative_url }}" alt="PhenoProfiler: end-to-end phenotypic profiling of high-content cell images" width="800" height="372" loading="lazy" decoding="async"></picture></a></div></div>
+<div class='paper-box' id='phenoprofiler'><div class='paper-box-image'><div><div class="badge stage-c">AI for Biology · Image-based Profiling</div><a class="paper-figure-link" href="{{ '/images/PhenoProfiler.png' | relative_url }}" target="_blank" rel="noopener" title="View full-size figure"><picture><source srcset="{{ '/images/PhenoProfiler.webp' | relative_url }}" type="image/webp"><img src="{{ '/images/PhenoProfiler.png' | relative_url }}" alt="PhenoProfiler: end-to-end phenotypic profiling of high-content cell images" width="800" height="372" loading="lazy" decoding="async"></picture></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [PhenoProfiler: Advancing phenotypic learning for image-based drug discovery](https://www.nature.com/articles/s41467-025-67479-w)
@@ -29,7 +29,7 @@
 
 </div></div>
 
-<div class='paper-box' id='spaim'><div class='paper-box-image'><div><div class="badge stage-a">(a) Cellular State · Spatial Omics</div><a class="paper-figure-link" href="{{ '/images/SpaIM.png' | relative_url }}" target="_blank" rel="noopener" title="View full-size figure"><picture><source srcset="{{ '/images/SpaIM.webp' | relative_url }}" type="image/webp"><img src="{{ '/images/SpaIM.png' | relative_url }}" alt="SpaIM: style-transfer imputation for single-cell spatial transcriptomics" width="800" height="680" loading="lazy" decoding="async"></picture></a></div></div>
+<div class='paper-box' id='spaim'><div class='paper-box-image'><div><div class="badge stage-c">AI for Biology · Spatial Omics</div><a class="paper-figure-link" href="{{ '/images/SpaIM.png' | relative_url }}" target="_blank" rel="noopener" title="View full-size figure"><picture><source srcset="{{ '/images/SpaIM.webp' | relative_url }}" type="image/webp"><img src="{{ '/images/SpaIM.png' | relative_url }}" alt="SpaIM: style-transfer imputation for single-cell spatial transcriptomics" width="800" height="680" loading="lazy" decoding="async"></picture></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SpaIM: Single-cell spatial transcriptomics imputation via style transfer](https://www.nature.com/articles/s41467-025-63185-9)
@@ -44,7 +44,7 @@
 
 <h3 class="pub-group">{% if include.lang == "zh" %}当前稿件与预印本{% else %}Current manuscripts &amp; preprints{% endif %}</h3>
 
-<div class='paper-box' id='weightcode'><div class='paper-box-image'><div><div class="badge stage-e">(e) Self-improving Models · Weight-Space Programming</div><a class="paper-figure-link" href="https://github.com/Gen-Verse/WeightCode/blob/main/assets/fig1.png" target="_blank" rel="noopener" title="WeightCode overview figure"><img src="https://raw.githubusercontent.com/Gen-Verse/WeightCode/main/assets/fig1.png" alt="WeightCode: executable weight-space programs install new capabilities into trained networks, rerun on other networks and support successive updates" loading="lazy" decoding="async" width="1241" height="676"></a></div></div>
+<div class='paper-box' id='weightcode'><div class='paper-box-image'><div><div class="badge stage-a">Model Programming · Weight-Space Programming</div><a class="paper-figure-link" href="https://github.com/Gen-Verse/WeightCode/blob/main/assets/fig1.png" target="_blank" rel="noopener" title="WeightCode overview figure"><img src="https://raw.githubusercontent.com/Gen-Verse/WeightCode/main/assets/fig1.png" alt="WeightCode: executable weight-space programs install new capabilities into trained networks, rerun on other networks and support successive updates" loading="lazy" decoding="async" width="1241" height="676"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WeightCode: Installing new capabilities into neural networks via weight-space programming](https://github.com/Gen-Verse/WeightCode)
@@ -59,7 +59,7 @@
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-d">(d) Experimental Choice · Intervention Design</div><a class="paper-figure-link" href="https://boom5426.github.io/VCDesign-CED/assets/vcdesign_overview.png" target="_blank" rel="noopener" title="View full-size figure"><img src="{{ '/images/publications/vcdesign.webp' | relative_url }}" alt="VCDesign: finite-budget intervention design for virtual cells" loading="lazy" decoding="async" width="800" height="498"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-c">AI for Biology · Intervention Design</div><a class="paper-figure-link" href="https://boom5426.github.io/VCDesign-CED/assets/vcdesign_overview.png" target="_blank" rel="noopener" title="View full-size figure"><img src="{{ '/images/publications/vcdesign.webp' | relative_url }}" alt="VCDesign: finite-budget intervention design for virtual cells" loading="lazy" decoding="async" width="800" height="498"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [VCDesign: Finite-budget intervention design for virtual cells](https://boom5426.github.io/VCDesign-CED/)
@@ -72,7 +72,7 @@
 
 </div></div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-c">(c) Evaluation &amp; Resolution · Measurement Limits</div><a class="paper-figure-link" href="https://boom5426.github.io/PertResolve/assets/fig1_overview.png" target="_blank" rel="noopener" title="View full-size figure"><img src="{{ '/images/publications/pertresolve.webp' | relative_url }}" alt="PertResolve: measurement resolution for fine-grained perturbation prediction" loading="lazy" decoding="async" width="800" height="710"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-c">AI for Biology · Measurement Resolution</div><a class="paper-figure-link" href="https://boom5426.github.io/PertResolve/assets/fig1_overview.png" target="_blank" rel="noopener" title="View full-size figure"><img src="{{ '/images/publications/pertresolve.webp' | relative_url }}" alt="PertResolve: measurement resolution for fine-grained perturbation prediction" loading="lazy" decoding="async" width="800" height="710"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Measurement resolution constrains fine-grained perturbation prediction](https://boom5426.github.io/PertResolve/)
@@ -85,7 +85,7 @@
 
 </div></div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-c">(c) Evaluation &amp; Resolution · Drug-response Components</div><a class="paper-figure-link" href="https://boom5426.github.io/DrugDis/assets/fig1_overview.png" target="_blank" rel="noopener" title="View full-size figure"><img src="{{ '/images/publications/drugdis.webp' | relative_url }}" alt="DrugDis: disentangling general and context-specific effects in drug-response prediction" loading="lazy" decoding="async" width="800" height="516"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-c">AI for Biology · Drug-response Evaluation</div><a class="paper-figure-link" href="https://boom5426.github.io/DrugDis/assets/fig1_overview.png" target="_blank" rel="noopener" title="View full-size figure"><img src="{{ '/images/publications/drugdis.webp' | relative_url }}" alt="DrugDis: disentangling general and context-specific effects in drug-response prediction" loading="lazy" decoding="async" width="800" height="516"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [DrugDis: Disentangling general and context-specific effects in drug-response prediction](https://boom5426.github.io/DrugDis/)
