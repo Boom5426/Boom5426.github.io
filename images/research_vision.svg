@@ -70,8 +70,7 @@
   <text x="1043" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#4E766D">Data</text>
   <text x="1137" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#4E766D">Virtual</text>
   <text x="1137" y="351" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#4E766D">cell</text>
-  <text x="1231" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#4E766D">Interven-</text>
-  <text x="1231" y="351" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#4E766D">tion</text>
+  <text x="1231" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4E766D">Intervention</text>
   <text x="1321" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#4E766D">Experiment</text>
   <path d="M1087 338 H1092 M1088 333 L1093 338 L1088 343" fill="none" stroke="#91A99F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M1181 338 H1186 M1182 333 L1187 338 L1182 343" fill="none" stroke="#91A99F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
