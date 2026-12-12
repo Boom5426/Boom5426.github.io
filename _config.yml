@@ -28,8 +28,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Bo Li 李波"
   avatar           : "images/CV_me.jpg"
-  bio              : "Ph.D. candidate · University of Macau<br>Visiting Ph.D. student · National University of Singapore"
-  bio_zh           : "澳门大学 计算机科学博士生<br>新加坡国立大学 访问博士生"
+  bio              : "Ph.D. candidate · University of Macau<br>Visiting Ph.D. student · National University of Singapore<br>Model Programming · Self-Evolving AI · AI for Biology"
+  bio_zh           : "澳门大学计算机科学博士生<br>新加坡国立大学访问博士生<br>模型编程 · 自我进化 AI · AI for Biology"
   location         : "Singapore / Macau"
   location_zh      : "新加坡 / 澳门"
   employer         :
