@@ -46,7 +46,7 @@ redirect_from:
     </div>
   </li>
   <li class="strand stage-b">
-    <div class="strand-label">{% include icon.html name="refresh-cw" %}<span>02 · SELF-EVOLVING AI</span></div>
+    <div class="strand-label">{% include icon.html name="project-diagram" %}<span>02 · SELF-EVOLVING AI</span></div>
     <div class="strand-body">
       <h3>How can AI systems turn experience and feedback into reliable, reusable capabilities?</h3>
       <p>I investigate systems that propose model updates from experience, evaluate them independently, and retain only changes that improve future tasks without sacrificing previously acquired capabilities. A central challenge is distinguishing genuine long-term improvement from short-lived gains or regressions.</p>
