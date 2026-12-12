@@ -3,14 +3,14 @@ main:
   - title: "Research"
     url: "/#research"
 
+  - title: "News"
+    url: "/#news"
+
   - title: "Publications"
     url: "/#publications"
 
   - title: "Software"
     url: "/#software"
-
-  - title: "News"
-    url: "/#news"
 
   - title: "Education"
     url: "/#education"
@@ -29,14 +29,14 @@ main_zh:
   - title: "研究"
     url: "/zh/#research"
 
+  - title: "动态"
+    url: "/zh/#news"
+
   - title: "论文"
     url: "/zh/#publications"
 
   - title: "软件"
     url: "/zh/#software"
-
-  - title: "动态"
-    url: "/zh/#news"
 
   - title: "教育"
     url: "/zh/#education"
