@@ -42,7 +42,7 @@
 
 </div></div>
 
-<h3 class="pub-group">{% if include.lang == "zh" %}在研工作 · 在审稿件与预印本{% else %}Current work · under review and preprints{% endif %}</h3>
+<h3 class="pub-group">{% if include.lang == "zh" %}当前稿件与预印本{% else %}Current manuscripts &amp; preprints{% endif %}</h3>
 
 <div class='paper-box' id='weightcode'><div class='paper-box-image'><div><div class="badge stage-e">(e) Self-improving Models · Weight-Space Programming</div><a class="paper-figure-link" href="https://github.com/Gen-Verse/WeightCode/blob/main/assets/fig1.png" target="_blank" rel="noopener" title="WeightCode overview figure"><img src="https://raw.githubusercontent.com/Gen-Verse/WeightCode/main/assets/fig1.png" alt="WeightCode: executable weight-space programs install new capabilities into trained networks, rerun on other networks and support successive updates" loading="lazy" decoding="async" width="1241" height="676"></a></div></div>
 <div class='paper-box-text' markdown="1">
@@ -66,7 +66,7 @@
 
 **Bo Li**<sup>†</sup>, Lin Wang<sup>†</sup>, Bob Zhang<sup>&#42;</sup>, Mengran Li, Zhenchao Tang, Chengyang Zhang, Minghao Sun, Chengliang Liu, Zhiyuan Liu, Yang Zhang<sup>&#42;</sup>
 
-<span class="venue venue-manuscript">Under review</span> 2026 &nbsp;·&nbsp; [Project](https://boom5426.github.io/VCDesign-CED/) &nbsp;·&nbsp; [Manuscript](https://github.com/Boom5426/VCDesign-CED/blob/main/paper/VCDesign.pdf) &nbsp;·&nbsp; [Code](https://github.com/Boom5426/VCDesign-CED) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/VCDesign) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="vcdesign">BibTeX</button>
+<span class="venue venue-manuscript">Manuscript</span> 2026 &nbsp;·&nbsp; [Project](https://boom5426.github.io/VCDesign-CED/) &nbsp;·&nbsp; [Manuscript](https://github.com/Boom5426/VCDesign-CED/blob/main/paper/VCDesign.pdf) &nbsp;·&nbsp; [Code](https://github.com/Boom5426/VCDesign-CED) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/VCDesign) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="vcdesign">BibTeX</button>
 
 {% if include.lang == "zh" %}**简介**：在固定预算下，按朝向目标状态的预测迁移对候选干预排序；用独立测得的留出结果给所选集合打分，并把证据迁移到尚无测量响应的候选上。{% else %}**TL;DR**: Ranks candidate interventions toward a target state under a fixed budget, scores the selected set against independently measured held-out outcomes, and transfers evidence to candidates with no measured response.{% endif %}
 
@@ -75,11 +75,11 @@
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge stage-c">(c) Evaluation &amp; Resolution · Measurement Limits</div><a class="paper-figure-link" href="https://boom5426.github.io/PertResolve/assets/fig1_overview.png" target="_blank" rel="noopener" title="View full-size figure"><img src="{{ '/images/publications/pertresolve.webp' | relative_url }}" alt="PertResolve: measurement resolution for fine-grained perturbation prediction" loading="lazy" decoding="async" width="800" height="710"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Distinguishing measurement and model limitations in perturbation prediction](https://boom5426.github.io/PertResolve/)
+[Measurement resolution constrains fine-grained perturbation prediction](https://boom5426.github.io/PertResolve/)
 
 **Bo Li**<sup>†</sup>, Chengyang Zhang<sup>†</sup>, Mengran Li<sup>†</sup>, Bob Zhang<sup>&#42;</sup>, Lin Wang, Zhenchao Tang, Jun Liu, Chengliang Liu, Chen Wei, Yuhao Yi<sup>&#42;</sup>, Jiancheng Lv, Yang Zhang<sup>&#42;</sup>
 
-<span class="venue venue-manuscript">Under review</span> 2026 &nbsp;·&nbsp; [Project](https://boom5426.github.io/PertResolve/) &nbsp;·&nbsp; [Manuscript](https://github.com/Boom5426/PertResolve/blob/main/manuscript/PertResolve_manuscript.pdf) &nbsp;·&nbsp; [Code](https://github.com/Boom5426/PertResolve) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/PertResolve_Bench) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="pertresolve">BibTeX</button>
+<span class="venue venue-manuscript">Manuscript</span> 2026 &nbsp;·&nbsp; [Project](https://boom5426.github.io/PertResolve/) &nbsp;·&nbsp; [Manuscript](https://github.com/Boom5426/PertResolve/blob/main/manuscript/PertResolve_manuscript.pdf) &nbsp;·&nbsp; [Code](https://github.com/Boom5426/PertResolve) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/PertResolve_Bench) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="pertresolve">BibTeX</button>
 
 {% if include.lang == "zh" %}**简介**：基于 470 个编码变体条件和 31 个公开扰动配置，以独立细胞半样本的可重复性参照分别评估扰动检测、变体识别与留出响应预测，揭示 TP53/KRAS 的测量局限和 JAK1 的模型局限。{% else %}**TL;DR**: Uses split-half reproducibility across 470 coding-variant conditions and 31 public perturbation configurations to separate detection, identification and held-out response prediction, exposing measurement limits in TP53/KRAS and a model gap in JAK1.{% endif %}
 
@@ -98,7 +98,7 @@
 
 </div></div>
 
-<div class="pub-additional">{% if include.lang == "zh" %}<strong>其他共同第一作者与共同通讯作者工作：</strong> <a href="https://github.com/Boom5426/PopRetrieve">PopRetrieve</a>（单细胞响应分布何时改善药物检索；共同通讯作者，在审）和 <a href="https://www.biorxiv.org/content/10.64898/2026.09.22.753654v2">MorphoSuff</a>（无标注形态何时足以支持靶向细胞测量；共同第一作者，bioRxiv 预印本）。{% else %}<strong>Other co-first and co-corresponding work:</strong> <a href="https://github.com/Boom5426/PopRetrieve">PopRetrieve</a> (when single-cell response distributions improve drug retrieval; co-corresponding author, under review) and <a href="https://www.biorxiv.org/content/10.64898/2026.09.22.753654v2">MorphoSuff</a> (when label-free morphology suffices for targeted cellular measurements; co-first author, bioRxiv preprint).{% endif %}</div>
+<div class="pub-additional">{% if include.lang == "zh" %}<strong>其他合作工作：</strong> <a href="https://arxiv.org/abs/2611.07319">WeightLoop</a>（合作作者，arXiv 预印本）；<a href="https://arxiv.org/abs/2605.07335">CellScientist</a>（共同第一作者，arXiv 预印本）；<a href="https://github.com/Boom5426/PopRetrieve">PopRetrieve</a>（共同通讯作者，稿件）；以及 <a href="https://www.biorxiv.org/content/10.64898/2026.09.22.753654v2">MorphoSuff</a>（共同第一作者，bioRxiv 预印本）。{% else %}<strong>Other collaborative work:</strong> <a href="https://arxiv.org/abs/2611.07319">WeightLoop</a> (co-author, arXiv preprint); <a href="https://arxiv.org/abs/2605.07335">CellScientist</a> (co-first author, arXiv preprint); <a href="https://github.com/Boom5426/PopRetrieve">PopRetrieve</a> (co-corresponding author, manuscript); and <a href="https://www.biorxiv.org/content/10.64898/2026.09.22.753654v2">MorphoSuff</a> (co-first author, bioRxiv preprint).{% endif %}</div>
 
 <div class="pub-record">{% if include.lang == "zh" %}完整论文列表见 {% else %}Full publication record on {% endif %}<a href="https://scholar.google.com/citations?hl=en&user=y1myk_IAAAAJ&view_op=list_works&sortby=pubdate"><strong>Google Scholar ↗</strong></a></div>
 
