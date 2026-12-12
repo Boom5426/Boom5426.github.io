@@ -2,7 +2,7 @@
 permalink: /zh/
 lang: zh
 title: "中文主页"
-description: "李波，澳门大学计算机科学博士生、新加坡国立大学访问博士生，研究多模态虚拟细胞、扰动建模、干预决策与权重空间编程。"
+description: "李波，澳门大学计算机科学博士生、新加坡国立大学访问博士生，研究模型编程、自我进化 AI 系统与 AI for Biology，重点关注多模态虚拟细胞、扰动建模和实验干预设计。"
 author_profile: true
 ---
 
@@ -44,7 +44,7 @@ author_profile: true
     </div>
   </li>
   <li class="strand stage-b">
-    <div class="strand-label">{% include icon.html name="refresh-cw" %}<span>02 · 自我进化 AI（SELF-EVOLVING AI）</span></div>
+    <div class="strand-label">{% include icon.html name="project-diagram" %}<span>02 · 自我进化 AI（SELF-EVOLVING AI）</span></div>
     <div class="strand-body">
       <h3>AI 系统如何将经验和反馈转化为可靠、可复用的能力？</h3>
       <p>我关注如何让系统根据任务经验提出模型更新，通过独立评估判断更新是否有效，并只保留能够改善后续任务、同时不损害已有能力的变化。核心挑战是区分真正的长期改进、短期性能提升与能力退化。</p>
