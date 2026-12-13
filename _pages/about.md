@@ -8,12 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-<h1 class="screen-reader-text">Bo Li 李波 — Model Programming, Self-Evolving AI, and AI for Biology</h1>
+<h1 class="screen-reader-text">Bo Li 李波 — Self-Evolving AI through Model Programming and Closed-Loop Discovery</h1>
 <span class='anchor' id='about-me'></span>
 <div class="hero-block">
-  <div class="hero-kicker">{% include icon.html name="code" %}<span>Research Areas</span><span class="hero-topics">Model Programming · Self-Evolving AI · AI for Biology</span></div>
-  <div class="hero-title">Model Programming &amp; Self-Evolving AI</div>
-  <p class="hero-copy">I study how executable programs can extend the capabilities of trained models, and how AI systems can learn from experience, feedback, and verification to improve reliably over time. I also develop AI methods for biology, focusing on multimodal virtual cells, perturbation modeling, and experimental intervention design. My long-term goal is to connect programmable models with evidence-driven scientific discovery.</p>
+  <div class="hero-kicker">{% include icon.html name="code" %}<span>Research Vision</span><span class="hero-topics">Model Programming · Closed-Loop Discovery · AI for Biology</span></div>
+  <div class="hero-title">Self-Evolving AI</div>
+  <div class="hero-subtitle">Through Model Programming and Closed-Loop Discovery</div>
+  <p class="hero-copy">I study how AI can turn experience on one problem into lasting capabilities for others. My research develops executable approaches to model programming, investigates whether AI can learn to improve models more effectively, and tests whether model updates lead to better scientific decisions. Multimodal virtual cells are a major application and testbed for this work.</p>
   <div class="hero-affiliations">
     <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>University of Macau</strong></a> (advisor <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>; co-advisor <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>)</span>
     <span>{% include icon.html name="globe-asia" %}Visiting <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> (host <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>)</span>
@@ -22,34 +23,36 @@ redirect_from:
 
 ## {% include icon.html name="flask" class="h-icon" %}Research {#research}
 
-<p class="research-intro">My research spans three complementary directions at different levels: methods for programming models, systems that improve through feedback, and AI methods for biological discovery. They are connected by a common question: how can models acquire useful capabilities and make those capabilities reliable beyond a single task or benchmark?</p>
+<p class="research-intro"><strong>Can AI turn experience into lasting abilities—and learn how to improve models more effectively over time?</strong> I pursue this question through model programming, learning from model edits, and closed-loop scientific discovery. A central requirement is independent evidence that new capabilities transfer, earlier skills persist, and subsequent decisions improve.</p>
 
 <figure class="research-figure">
-  <a href="{{ '/images/research_vision.svg' | relative_url }}" title="Open the research framework">
-    <img src="{{ '/images/research_vision.svg' | relative_url }}"
-         alt="Research framework connecting three complementary directions: Model Programming develops executable ways to extend trained models; Self-Evolving AI studies how experience and feedback can produce independently verified updates; AI for Biology develops multimodal virtual cells, perturbation models and intervention design. A dashed feedback path marks experimental integration as a long-term research goal."
-         width="1440" height="680" loading="lazy" decoding="async">
+  <a href="{{ '/images/research_loop_v5.svg' | relative_url }}" title="Open the full-size research vision">
+    <picture>
+      <source media="(max-width: 42em)" srcset="{{ '/images/research_loop_v5_vertical.svg' | relative_url }}" width="760" height="1730" type="image/svg+xml">
+      <img src="{{ '/images/research_loop_v5.svg' | relative_url }}" width="1440" height="650" loading="lazy" decoding="async"
+           alt="MODEL, DISCOVER, EVOLVE framework. The current model represents, reasons, predicts and designs. Given goals and constraints, the system proposes or selects experiments and obtains new evidence. Model programming can change weights, modules or routing. Independent testing determines whether the update is retained and used in the next round. A separate dotted path denotes learning from editing outcomes. Multimodal virtual cells are an example application.">
+    </picture>
   </a>
-  <figcaption><strong>Three complementary research directions.</strong> Model Programming addresses how a model can be extended; Self-Evolving AI addresses how updates can be discovered, tested and accumulated; AI for Biology provides scientific problems grounded in biological measurements and experiments. The dashed feedback path represents a long-term integration goal, not a claim that a complete autonomous loop has already been demonstrated.</figcaption>
+  <figcaption><strong>Research vision: MODEL → DISCOVER → EVOLVE.</strong> Goals and constraints shape experiment selection; new evidence informs model programming; only independently validated updates return to the next round. The dotted path concerns a separate question: can the program generator learn from editing outcomes to propose better edits?</figcaption>
 </figure>
 
 <ol class="research-strands">
   <li class="strand stage-a">
-    <div class="strand-label">{% include icon.html name="code" %}<span>01 · MODEL PROGRAMMING</span><span class="research-focus">Core method</span></div>
+    <div class="strand-label">{% include icon.html name="code" %}<span>AIM 1 · MODEL PROGRAMMING</span></div>
     <div class="strand-body">
-      <h3>How can executable programs extend the capabilities of trained models?</h3>
-      <p>I study programmatic ways to modify and extend models, with an emphasis on making capability changes explicit, composable, reusable and testable. Weight-space programming is one concrete approach within this broader direction, not its definition.</p>
+      <h3>Can an executable model program create a skill that transfers, composes, and persists?</h3>
+      <p>I study programs that inspect a trained model and change its weights, modules, or computational routing. I will test whether a model can use the new skill independently, transfer it across models, combine it with existing skills, and retain earlier capabilities. Weight-space programming is one concrete starting point.</p>
       <div class="research-work">
         <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a>
-        <span>Weight-space programming</span>
+        <span>Weight-space programming · prior work</span>
       </div>
     </div>
   </li>
   <li class="strand stage-b">
-    <div class="strand-label">{% include icon.html name="project-diagram" %}<span>02 · SELF-EVOLVING AI</span></div>
+    <div class="strand-label">{% include icon.html name="project-diagram" %}<span>AIM 2 · LEARNING TO IMPROVE</span><span class="research-focus">Current focus</span></div>
     <div class="strand-body">
-      <h3>How can AI systems turn experience and feedback into reliable, reusable capabilities?</h3>
-      <p>I investigate systems that propose model updates from experience, evaluate them independently, and retain only changes that improve future tasks without sacrificing previously acquired capabilities. A central challenge is distinguishing genuine long-term improvement from short-lived gains or regressions.</p>
+      <h3>Can AI learn to make more effective model edits, rather than merely solve tasks better?</h3>
+      <p>I distinguish the abilities of the target model from those of the program generator. I will compare original and improved editors on the same unseen models under matched evidence, attempt limits, and compute. Recursive self-improvement is a further hypothesis, conditional on stronger editing ability and independent safety checks.</p>
       <div class="research-work">
         <a href="https://arxiv.org/abs/2611.07319">WeightLoop</a>
         <span>Related collaborative preprint</span>
@@ -57,28 +60,31 @@ redirect_from:
     </div>
   </li>
   <li class="strand stage-c">
-    <div class="strand-label">{% include icon.html name="microscope" %}<span>03 · AI FOR BIOLOGY</span></div>
+    <div class="strand-label">{% include icon.html name="microscope" %}<span>AIM 3 · CLOSED-LOOP DISCOVERY</span></div>
     <div class="strand-body">
-      <h3>How can AI models connect biological measurements, perturbations and experimental decisions?</h3>
-      <p>I develop computational methods for multimodal virtual cells, genetic and drug perturbation modeling, measurement-aware evaluation, and finite-budget intervention design.</p>
+      <h3>Do newly learned capabilities improve the outcomes of future scientific experiments?</h3>
+      <p>Using multimodal virtual cells, I study how models can retrieve evidence, predict responses, or score interventions directly under fixed budgets. I will test whether verified model updates improve intervention choices across cellular contexts, using independent outcomes and prospective experiments.</p>
       <div class="research-work">
+        <a href="https://boom5426.github.io/VCDesign-CED/">VCDesign</a>
         <a href="https://qsong-github.github.io/MVCBench/">MVCBench</a>
         <a href="https://phenoprofiler.org/">PhenoProfiler</a>
-        <a href="https://boom5426.github.io/VCDesign-CED/">VCDesign</a>
         <a href="https://boom5426.github.io/PertResolve/">PertResolve</a>
         <a href="https://boom5426.github.io/DrugDis/">DrugDis</a>
-        <a href="https://github.com/QSong-github/SpaIM">SpaIM</a>
-        <a href="https://arxiv.org/abs/2605.07335">CellScientist</a>
       </div>
     </div>
   </li>
 </ol>
 
 <div class="research-next" id="vision">
-  <span class="research-next-label">Long-term research vision</span>
-  <p>My long-term goal is to connect these directions in evidence-driven scientific workflows: experimental outcomes provide new evidence; candidate model updates are expressed as programs and independently evaluated; validated changes are retained as reusable capabilities; and those capabilities are tested by whether they improve subsequent scientific predictions and experimental decisions.</p>
-  <p><strong>Scope:</strong> the three directions currently address distinct methodological, system-level and application questions. Their full integration into a reliable experimental self-evolution loop remains a research goal.</p>
+  <span class="research-next-label">What would count as success?</span>
+  <ul>
+    <li><strong>Transfer and retention:</strong> new skills work on unseen combinations and independently trained models without erasing prior abilities.</li>
+    <li><strong>Better editing:</strong> a learned program generator improves new models more reliably than the fixed generator, under matched evidence and compute.</li>
+    <li><strong>Scientific benefit:</strong> reprogrammed models select interventions with better independently measured outcomes under the same experimental budget.</li>
+  </ul>
 </div>
+
+<p class="research-foundations"><strong>Research foundations.</strong> <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a> provides an initial demonstration of executable weight programs; <a href="https://www.nature.com/articles/s41467-026-80303-3">MVCBench</a>, <a href="https://www.nature.com/articles/s41467-025-67479-w">PhenoProfiler</a>, and <a href="https://www.nature.com/articles/s41467-025-63185-9">SpaIM</a> establish prior contributions to multimodal biological modeling. PertResolve, DrugDis, and VCDesign extend this foundation toward measurement-aware evaluation and intervention design.</p>
 
 ## {% include icon.html name="bullhorn" class="h-icon" %}News {#news}
 

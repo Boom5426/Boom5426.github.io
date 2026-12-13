@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1730" viewBox="0 0 760 1730" role="img" aria-labelledby="figureTitle figureDesc">
+<title id="figureTitle">MODEL, DISCOVER, EVOLVE: learning through closed-loop discovery</title><desc id="figureDesc">A research vision, not an achieved autonomous system. The current model represents, reasons, predicts and designs. A discovery process selects tests under goals and constraints and obtains new evidence. Model programming uses evidence to define and install capabilities through weights, modules or routing. An independently verified updated model can enter the next round. A dotted inner arrow represents the separate future objective of learning to propose better edits from editing outcomes. Multimodal virtual cells are an example application.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#5B7087"/></marker><marker id="arrow-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#398B80"/></marker><marker id="arrow-violet" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#8168A5"/></marker></defs>
+<rect width="760" height="1730" fill="#FAFBFC" rx="16"/>
+<rect x="39" y="26" width="682" height="409" rx="18" fill="#FFFFFF" stroke="#587FA9" stroke-width="2.1"/>
+<path d="M57 26 H703 Q721 26 721 44 V77 H39 V44 Q39 26 57 26" fill="#E4EFFB"/>
+<path d="M39 77 H721" fill="none" stroke="#587FA9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="63" y="61" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="16" font-weight="750" fill="#587FA9" text-anchor="start" >a</text>
+<text x="380" y="61" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="30" font-weight="750" fill="#263746" text-anchor="middle" >MODEL</text>
+<text x="380" y="114" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="23" font-weight="600" fill="#587FA9" text-anchor="middle" >What can the model do?</text>
+<text x="208" y="186" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#5A88B3" text-anchor="middle" >Represent</text>
+<circle cx="208" cy="233" r="29" fill="#F4F7FB" stroke="#5A88B3" stroke-width="1.4"/>
+<path d="M208 216 L191 230" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M208 216 L222 223" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M208 216 L199 249" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M191 230 L199 249" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M191 230 L223 246" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M222 223 L223 246" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M199 249 L223 246" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M222 223 L199 249" fill="none" stroke="#5A88B3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="208" cy="216" r="4.8" fill="#F4F7FB" stroke="#5A88B3" stroke-width="1.4"/>
+<circle cx="191" cy="230" r="4.8" fill="#F4F7FB" stroke="#5A88B3" stroke-width="1.4"/>
+<circle cx="222" cy="223" r="4.8" fill="#F4F7FB" stroke="#5A88B3" stroke-width="1.4"/>
+<circle cx="199" cy="249" r="4.8" fill="#F4F7FB" stroke="#5A88B3" stroke-width="1.4"/>
+<circle cx="223" cy="246" r="4.8" fill="#F4F7FB" stroke="#5A88B3" stroke-width="1.4"/>
+<text x="552" y="186" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#3F9489" text-anchor="middle" >Reason</text>
+<circle cx="552" cy="233" r="29" fill="#F4F7FB" stroke="#3F9489" stroke-width="1.4"/>
+<path d="M552 216 L535 230" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M552 216 L566 223" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M552 216 L543 249" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M535 230 L543 249" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M535 230 L567 246" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M566 223 L567 246" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M543 249 L567 246" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M566 223 L543 249" fill="none" stroke="#3F9489" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="552" cy="216" r="4.8" fill="#F4F7FB" stroke="#3F9489" stroke-width="1.4"/>
+<circle cx="535" cy="230" r="4.8" fill="#F4F7FB" stroke="#3F9489" stroke-width="1.4"/>
+<circle cx="566" cy="223" r="4.8" fill="#F4F7FB" stroke="#3F9489" stroke-width="1.4"/>
+<circle cx="543" cy="249" r="4.8" fill="#F4F7FB" stroke="#3F9489" stroke-width="1.4"/>
+<circle cx="567" cy="246" r="4.8" fill="#F4F7FB" stroke="#3F9489" stroke-width="1.4"/>
+<text x="208" y="305" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#C17E6F" text-anchor="middle" >Predict</text>
+<circle cx="208" cy="352" r="29" fill="#F4F7FB" stroke="#C17E6F" stroke-width="1.4"/>
+<path d="M208 335 L191 349" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M208 335 L222 342" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M208 335 L199 368" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M191 349 L199 368" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M191 349 L223 365" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M222 342 L223 365" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M199 368 L223 365" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M222 342 L199 368" fill="none" stroke="#C17E6F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="208" cy="335" r="4.8" fill="#F4F7FB" stroke="#C17E6F" stroke-width="1.4"/>
+<circle cx="191" cy="349" r="4.8" fill="#F4F7FB" stroke="#C17E6F" stroke-width="1.4"/>
+<circle cx="222" cy="342" r="4.8" fill="#F4F7FB" stroke="#C17E6F" stroke-width="1.4"/>
+<circle cx="199" cy="368" r="4.8" fill="#F4F7FB" stroke="#C17E6F" stroke-width="1.4"/>
+<circle cx="223" cy="365" r="4.8" fill="#F4F7FB" stroke="#C17E6F" stroke-width="1.4"/>
+<text x="552" y="305" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#8E79AA" text-anchor="middle" >Design</text>
+<circle cx="552" cy="352" r="29" fill="#F4F7FB" stroke="#8E79AA" stroke-width="1.4"/>
+<path d="M552 335 L535 349" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M552 335 L566 342" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M552 335 L543 368" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M535 349 L543 368" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M535 349 L567 365" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M566 342 L567 365" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M543 368 L567 365" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M566 342 L543 368" fill="none" stroke="#8E79AA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="552" cy="335" r="4.8" fill="#F4F7FB" stroke="#8E79AA" stroke-width="1.4"/>
+<circle cx="535" cy="349" r="4.8" fill="#F4F7FB" stroke="#8E79AA" stroke-width="1.4"/>
+<circle cx="566" cy="342" r="4.8" fill="#F4F7FB" stroke="#8E79AA" stroke-width="1.4"/>
+<circle cx="543" cy="368" r="4.8" fill="#F4F7FB" stroke="#8E79AA" stroke-width="1.4"/>
+<circle cx="567" cy="365" r="4.8" fill="#F4F7FB" stroke="#8E79AA" stroke-width="1.4"/>
+<circle cx="380" cy="291" r="41" fill="#FFFFFF" stroke="#5B86A8" stroke-width="2.5"/>
+<text x="380" y="300" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="31" font-weight="700" fill="#466D91" text-anchor="middle" >Mₜ</text>
+<path d="M237 246 L344 274 M522 247 L417 274 M237 337 L344 310 M522 337 L417 309" fill="none" stroke="#9AACBB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="380" y="417" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#647587" text-anchor="middle" >Represent · reason · predict · design</text>
+<path d="M380 439 V485" fill="none" stroke="#547EA8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" />
+<rect x="39" y="490" width="682" height="411" rx="18" fill="#FFFFFF" stroke="#4F9689" stroke-width="2.1"/>
+<path d="M57 490 H703 Q721 490 721 508 V541 H39 V508 Q39 490 57 490" fill="#DDF3ED"/>
+<path d="M39 541 H721" fill="none" stroke="#4F9689" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="63" y="525" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="16" font-weight="750" fill="#4F9689" text-anchor="start" >b</text>
+<text x="380" y="525" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="30" font-weight="750" fill="#263746" text-anchor="middle" >DISCOVER</text>
+<text x="380" y="578" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="23" font-weight="600" fill="#4F9689" text-anchor="middle" >What should we test next?</text>
+<circle cx="220" cy="650" r="26" fill="#fff" stroke="#438B80" stroke-width="2"/>
+<circle cx="220" cy="650" r="15" fill="#fff" stroke="#438B80" stroke-width="1.7"/>
+<circle cx="220" cy="650" r="5" fill="#438B80" stroke="#438B80" stroke-width="1"/>
+<path d="M221 649 l22 -25" fill="none" stroke="#438B80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)" />
+<path d="M515 633 H582" fill="none" stroke="#537D75" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="560" cy="633" r="5.8" fill="#fff" stroke="#537D75" stroke-width="1.7"/>
+<path d="M515 650 H582" fill="none" stroke="#537D75" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="540" cy="650" r="5.8" fill="#fff" stroke="#537D75" stroke-width="1.7"/>
+<path d="M515 667 H582" fill="none" stroke="#537D75" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="568" cy="667" r="5.8" fill="#fff" stroke="#537D75" stroke-width="1.7"/>
+<text x="220" y="703" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#385E5A" text-anchor="middle" >Goal</text>
+<text x="548" y="703" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#385E5A" text-anchor="middle" >Constraints</text>
+<path d="M220 719 V738 H380 V753 M548 719 V738 H380" fill="none" stroke="#6B9B90" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"  />
+<rect x="88" y="756" width="584" height="74" rx="13" fill="#F6FCFA" stroke="#539688" stroke-width="2"/>
+<text x="380" y="786" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#276F66" text-anchor="middle" >Propose or select tests</text>
+<text x="380" y="813" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="20" font-weight="450" fill="#536870" text-anchor="middle" >Generate · retrieve · predict · score</text>
+<path d="M380 833 V845 H240 V852" fill="none" stroke="#4B8F82" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)" />
+<rect x="94" y="848" width="290" height="44" rx="9" fill="#FFFFFF" stroke="#C2D5D1" stroke-width="1.4"/>
+<text x="239" y="878" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="23" font-weight="700" fill="#355F59" text-anchor="middle" >Run tests</text>
+<path d="M388 871 H412" fill="none" stroke="#4B8F82" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)" />
+<rect x="420" y="848" width="252" height="44" rx="9" fill="#EAF6F3" stroke="#8FBEB3" stroke-width="1.4"/>
+<text x="546" y="878" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="23" font-weight="700" fill="#2F756A" text-anchor="middle" >New evidence</text>
+<path d="M546 903 V932 H380 V941" fill="none" stroke="#398B80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)" />
+<rect x="39" y="948" width="682" height="414" rx="18" fill="#FFFFFF" stroke="#8C75AD" stroke-width="2.1"/>
+<path d="M57 948 H703 Q721 948 721 966 V999 H39 V966 Q39 948 57 948" fill="#EFE5F8"/>
+<path d="M39 999 H721" fill="none" stroke="#8C75AD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="63" y="983" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="16" font-weight="750" fill="#8C75AD" text-anchor="start" >c</text>
+<text x="380" y="983" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="30" font-weight="750" fill="#263746" text-anchor="middle" >EVOLVE</text>
+<text x="380" y="1036" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="23" font-weight="600" fill="#8C75AD" text-anchor="middle" >What should the model learn?</text>
+<rect x="86" y="1060" width="588" height="69" rx="10" fill="#FBF8FD" stroke="#D7C9E6" stroke-width="1.4"/>
+<text x="116" y="1086" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#71558F" text-anchor="start" >01 · Define a new skill</text>
+<text x="116" y="1112" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="20" font-weight="500" fill="#647180" text-anchor="start" >Success criteria · evidence</text>
+<path d="M380 1134 V1146" fill="none" stroke="#8168A5" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-violet)" />
+<rect x="86" y="1154" width="588" height="111" rx="12" fill="#FBF9FD" stroke="#927BB0" stroke-width="1.9"/>
+<text x="380" y="1182" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="24" font-weight="700" fill="#705691" text-anchor="middle" >02 · Model programming</text>
+<rect x="183" y="1196" width="9" height="9" rx="2" fill="#B4D3E8" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="194" y="1196" width="9" height="9" rx="2" fill="#DBCCE9" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="205" y="1196" width="9" height="9" rx="2" fill="#F3D89E" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="183" y="1207" width="9" height="9" rx="2" fill="#DBCCE9" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="194" y="1207" width="9" height="9" rx="2" fill="#F3D89E" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="205" y="1207" width="9" height="9" rx="2" fill="#B4D3E8" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="183" y="1218" width="9" height="9" rx="2" fill="#F3D89E" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="194" y="1218" width="9" height="9" rx="2" fill="#B4D3E8" stroke="#8498A4" stroke-width="0.5"/>
+<rect x="205" y="1218" width="9" height="9" rx="2" fill="#DBCCE9" stroke="#8498A4" stroke-width="0.5"/>
+<text x="198" y="1253" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="21" font-weight="650" fill="#354657" text-anchor="middle" >Weights</text>
+<rect x="357" y="1195" width="44" height="15" rx="3" fill="#E1D7F0" stroke="#8E82A5" stroke-width="1"/>
+<rect x="361" y="1206" width="44" height="15" rx="3" fill="#C9DBED" stroke="#8E82A5" stroke-width="1"/>
+<rect x="365" y="1217" width="44" height="15" rx="3" fill="#F2E5C3" stroke="#8E82A5" stroke-width="1"/>
+<text x="379" y="1253" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="21" font-weight="650" fill="#354657" text-anchor="middle" >Modules</text>
+<circle cx="538" cy="1210" r="6" fill="#C9DDEA" stroke="#758FA8" stroke-width="1.3"/>
+<circle cx="579" cy="1198" r="6" fill="#F0DAB4" stroke="#A58C6D" stroke-width="1.3"/>
+<circle cx="579" cy="1227" r="6" fill="#D9CCEB" stroke="#8D79A9" stroke-width="1.3"/>
+<path d="M544 1210 H555 V1198 H572 M555 1210 V1227 H572" fill="none" stroke="#8491A6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="559" y="1253" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="21" font-weight="650" fill="#354657" text-anchor="middle" >Routing</text>
+<path d="M380 1267 V1276" fill="none" stroke="#8168A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-violet)" />
+<rect x="86" y="1281" width="588" height="66" rx="10" fill="#F7F2FB" stroke="#DCCEEA" stroke-width="1.3"/>
+<text x="116" y="1307" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" fill="#71558F" text-anchor="start" >03 · Verify independently</text>
+<text x="116" y="1334" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="19" font-weight="500" fill="#637180" text-anchor="start" >New skills transfer? Prior skills persist?</text>
+<path d="M668 1328 H707 V1181 H678" fill="none" stroke="#947AAF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-violet)" stroke-dasharray="6 7"/>
+<text x="380" y="1385" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="18" font-weight="550" fill="#806B9F" text-anchor="middle" >Learn from edit outcomes: a separate objective</text>
+<path d="M380 1364 V1413 H13 V233 H36" fill="none" stroke="#8067A2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-violet)" />
+<rect x="156" y="1398" width="475" height="35" rx="6" fill="#FAFBFC" stroke="none" stroke-width="0"/>
+<text x="390" y="1422" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="21" font-weight="750" fill="#756094" text-anchor="middle" >Validated Mₜ₊₁ → next round</text>
+<rect x="39" y="1449" width="682" height="270" rx="14" fill="#FCFBF7" stroke="#D6C9A8" stroke-width="1.6"/>
+<text x="380" y="1473" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" fill="#806E4E" text-anchor="middle" >Example · Multimodal virtual cells</text>
+<circle cx="88" cy="1515" r="14" fill="#E9C0B4" stroke="#C18475" stroke-width="1.2"/>
+<text x="121" y="1515" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" fill="#32475A" text-anchor="start" >Represent cell states</text>
+<text x="121" y="1543" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="18" font-weight="500" fill="#667583" text-anchor="start" >Expression and morphology</text>
+<path d="M66 1568 H694" fill="none" stroke="#E8E0D3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="88" cy="1587" r="14" fill="#B1D5C7" stroke="#7BAB9C" stroke-width="1.2"/>
+<text x="121" y="1587" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" fill="#32475A" text-anchor="start" >Choose interventions</text>
+<text x="121" y="1615" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="18" font-weight="500" fill="#667583" text-anchor="start" >Retrieve · predict · score</text>
+<path d="M66 1640 H694" fill="none" stroke="#E8E0D3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="88" cy="1659" r="14" fill="#C9BBDE" stroke="#9B81B7" stroke-width="1.2"/>
+<text x="121" y="1659" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" fill="#32475A" text-anchor="start" >Improve future choices</text>
+<text x="121" y="1687" font-family="Arial, 'Helvetica Neue', sans-serif" font-size="18" font-weight="500" fill="#667583" text-anchor="start" >Test decisions in new contexts</text>
+</svg>

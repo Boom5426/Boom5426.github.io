@@ -342,3 +342,35 @@ html { scroll-behavior: smooth; }
   .lightbox-close { color: #b8c0cc; }
   .pub-group, .news-earlier summary { color: #9bbcfc; }
 }
+
+
+/* Proposal V5 identity and research flow, retaining existing page components. */
+.hero-subtitle {
+  margin: -.15rem 0 .62rem;
+  font-size: clamp(1.04rem, 1.55vw, 1.19rem);
+  font-weight: 660;
+  letter-spacing: -.012em;
+  line-height: 1.35;
+  color: #496E94;
+}
+.research-intro { max-width: 56rem; line-height: 1.62; }
+.research-intro strong { color: #2E465D; }
+.research-foundations {
+  margin: .75rem 0 1.6rem;
+  padding-top: .7rem;
+  border-top: 1px solid #e3e7ee;
+  color: #657181;
+  font-size: .79em;
+  line-height: 1.55;
+}
+.research-foundations strong { color: #35495E; }
+.research-figure picture { display: block; width: 100%; }
+@media (max-width: 42em) {
+  .hero-subtitle { font-size: 1.04rem; }
+  .research-figure img { max-width: 100%; }
+}
+@media (prefers-color-scheme: dark) {
+  .hero-subtitle { color: #ABC8F0; }
+  .research-intro strong, .research-foundations strong { color: #DBE5F2; }
+  .research-foundations { color: #A5B0BF; border-top-color: #2d3440; }
+}
