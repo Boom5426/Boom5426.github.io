@@ -404,3 +404,47 @@ html { scroll-behavior: smooth; }
   .research-aims-note { color: #adbaca; border-left-color: #516782; }
   .research-strands .strand-label { color: #abc8e6; }
 }
+
+/* Compact academic sidebar: readable on laptop, two columns on wide desktop. */
+@media (min-width: 57.8125em) {
+  .sidebar .author__bio {
+    margin-top: .4rem;
+    margin-bottom: .65rem;
+    font-size: .84em;
+    line-height: 1.44;
+  }
+  .sidebar .author__urls-wrapper { width: 100%; min-width: 0; }
+  .sidebar .author__urls { width: 100%; box-sizing: border-box; }
+  .sidebar .author__urls li { min-width: 0; }
+}
+@media (min-width: 75em) {
+  .sidebar .author__urls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: .3rem;
+    row-gap: .12rem;
+    align-items: start;
+  }
+  .sidebar .author__urls .author__location {
+    grid-column: 1 / -1;
+    white-space: nowrap;
+    margin-bottom: .22rem;
+    padding-bottom: .3rem;
+    border-bottom: 1px solid rgba(125, 140, 165, .25);
+  }
+  .sidebar .author__urls .author__link-item a {
+    display: inline-flex;
+    align-items: center;
+    gap: .18rem;
+    max-width: 100%;
+    margin-bottom: 0;
+    padding: .16rem 0;
+    font-size: .8em;
+    white-space: nowrap;
+  }
+  .sidebar .author__urls .author__link-item .icon {
+    width: 1.03em;
+    height: 1.03em;
+    flex: 0 0 auto;
+  }
+}

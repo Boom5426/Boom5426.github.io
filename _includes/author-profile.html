@@ -6,7 +6,7 @@
   One ordered list of profile links, rendered twice: labelled in the desktop sidebar
   and as an icon row on small screens. Unset keys in _config.yml are skipped.
 {% endcomment %}
-{% assign link_keys = "uri,email,linkedin,twitter,researchgate,dblp,github,googlescholar,orcid,cv,wechat,xiaohongshu" | split: "," %}
+{% assign link_keys = "uri,email,linkedin,twitter,researchgate,dblp,github,googlescholar,orcid,wechat,xiaohongshu" | split: "," %}
 
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
@@ -22,11 +22,11 @@
   <div class="author__urls-wrapper">
     <ul class="author__urls social-icons">
       {% if author.location %}
-        <li>{% include icon.html name="map-marker-alt" class="icon-fw" %} {% if page.lang == "zh" and author.location_zh %}{{ author.location_zh }}{% else %}{{ author.location }}{% endif %}</li>
+        <li class="author__location">{% include icon.html name="map-marker-alt" class="icon-fw" %} {% if page.lang == "zh" and author.location_zh %}{{ author.location_zh }}{% else %}{{ author.location }}{% endif %}</li>
       {% endif %}
       {% for key in link_keys %}{% assign link_value = author[key] %}{% if link_value %}
         {% include profile-link.html key=key value=link_value %}
-        <li><a href="{{ link_href }}"{% if link_title %} title="{{ link_title }}"{% endif %}>{% include icon.html name=link_icon class="icon-fw" %} {{ link_label }}</a></li>
+        <li class="author__link-item"><a href="{{ link_href }}" aria-label="{{ link_label }}"{% if link_title %} title="{{ link_title }}"{% endif %}>{% include icon.html name=link_icon class="icon-fw" %} {% if key == "googlescholar" and page.lang != "zh" %}Scholar{% else %}{{ link_label }}{% endif %}</a></li>
       {% endif %}{% endfor %}
     </ul>
     <div class="author__urls_sm">
