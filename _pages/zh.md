@@ -14,7 +14,7 @@ author_profile: true
   <div class="hero-subtitle">通过模型编程与闭环科学发现实现持续能力提升</div>
   <p class="hero-copy">我研究 AI 如何通过与外部世界交互获得证据，并利用这些证据改进自身模型。目标不只是解决单次任务，而是将发现转化为可迁移、可长期保留的模型能力，使后续决策持续改善。我重点探索通过模型编程实现可验证的模型内部更新，并以多模态虚拟细胞作为首个科学验证场景，兼顾工程设计与软件系统等更广泛的应用。</p>
   <div class="hero-affiliations">
-    <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>澳门大学</strong></a>（导师 <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>；联合导师 <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>）</span>
+    <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>澳门大学</strong></a>（导师 <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>；联合导师 <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>，普渡大学）</span>
     <span>{% include icon.html name="globe-asia" %}访问 <a href="https://www.nus.edu.sg/"><strong>新加坡国立大学</strong></a>（合作导师 <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>）</span>
   </div>
 </div>
