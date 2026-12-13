@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-13",
   "repositories": {
-    "Boom5426/VCDesign-CED": {
-      "stars": 5,
-      "url": "https://github.com/Boom5426/VCDesign-CED"
+    "Gen-Verse/WeightCode": {
+      "stars": 65,
+      "url": "https://github.com/Gen-Verse/WeightCode"
     },
     "QSong-github/MVCBench": {
       "stars": 10,
@@ -13,29 +13,25 @@
       "stars": 11,
       "url": "https://github.com/QSong-github/PhenoProfiler"
     },
-    "Boom5426/Awesome-Virtual-Cell": {
-      "stars": 337,
-      "url": "https://github.com/Boom5426/Awesome-Virtual-Cell"
+    "Boom5426/VCDesign": {
+      "stars": 6,
+      "url": "https://github.com/Boom5426/VCDesign"
     },
     "Boom5426/Nature-Paper-Skills": {
-      "stars": 671,
+      "stars": 725,
       "url": "https://github.com/Boom5426/Nature-Paper-Skills"
     },
-    "QSong-github/SpaIM": {
-      "stars": 24,
-      "url": "https://github.com/QSong-github/SpaIM"
+    "QSong-github/DrugClaw": {
+      "stars": 121,
+      "url": "https://github.com/QSong-github/DrugClaw"
     },
-    "Gen-Verse/WeightCode": {
-      "stars": 10,
-      "url": "https://github.com/Gen-Verse/WeightCode"
+    "Boom5426/Awesome-Virtual-Cell": {
+      "stars": 346,
+      "url": "https://github.com/Boom5426/Awesome-Virtual-Cell"
     },
     "Boom5426/Awesome-Weight-Space-Programming": {
-      "stars": 8,
+      "stars": 31,
       "url": "https://github.com/Boom5426/Awesome-Weight-Space-Programming"
-    },
-    "QSong-github/DrugClaw": {
-      "stars": 118,
-      "url": "https://github.com/QSong-github/DrugClaw"
     }
   }
 }
