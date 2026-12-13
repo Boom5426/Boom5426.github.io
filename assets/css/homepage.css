@@ -1,5 +1,5 @@
 /* Compact homepage refinements. Base theme and system color preference stay intact. */
-.hero-copy { max-width: 58rem; line-height: 1.6; }
+.hero-copy { max-width: none; line-height: 1.6; }
 .hero-evidence {
   display: flex;
   flex-wrap: wrap;
@@ -38,6 +38,7 @@ html { scroll-behavior: smooth; }
   flex-wrap: wrap;
   gap: .2rem 1.1rem;
   margin: .65rem 0 .1rem;
+  max-width: none;
   color: #56606d;
   font-size: .8em;
   line-height: 1.5;
@@ -367,7 +368,7 @@ html { scroll-behavior: smooth; }
   line-height: 1.35;
   color: #496E94;
 }
-.research-intro { max-width: 56rem; line-height: 1.62; }
+.research-intro { max-width: none; line-height: 1.62; }
 .research-intro strong { color: #2E465D; }
 .research-foundations {
   margin: .75rem 0 1.6rem;
@@ -378,6 +379,29 @@ html { scroll-behavior: smooth; }
   line-height: 1.55;
 }
 .research-foundations strong { color: #35495E; }
+/* The theme's global figure rule uses flex layout; the research figure must
+   instead own one full-width rail for image and caption. */
+.research-figure {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.research-figure > a,
+.research-figure > figcaption {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.research-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 0;
+}
 .research-figure picture { display: block; width: 100%; }
 @media (max-width: 42em) {
   .hero-subtitle { font-size: 1.04rem; }
@@ -448,3 +472,31 @@ html { scroll-behavior: smooth; }
     flex: 0 0 auto;
   }
 }
+
+/* One content rail for every main homepage section (EN / ZH).
+   Restrict the rule to actual top-level blocks so inner paper-card layouts,
+   icons and small-screen author links keep their existing sizing. */
+.page__inner-wrap,
+.page__content { min-width: 0; }
+.page__content > .hero-block,
+.page__content > .research-intro,
+.page__content > .research-figure,
+.page__content > .research-aims-note,
+.page__content > .research-strands,
+.page__content > .research-next,
+.page__content > .research-foundations,
+.page__content > .news-window,
+.page__content > .news-earlier,
+.page__content > .paper-box,
+.page__content > .software-table,
+.page__content > .pub-record,
+.page__content > .pub-additional,
+.page__content > .logo-row {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.page__content > .paper-box { min-width: 0; }
+.page__content > .paper-box > .paper-box-text,
+.page__content > .paper-box > .paper-box-image { min-width: 0; }
+.page__content > .paper-box > .paper-box-text { overflow-wrap: break-word; }
