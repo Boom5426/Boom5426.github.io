@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="680" viewBox="0 0 1440 680" role="img" aria-labelledby="title desc">
+  <title id="title">Research directions: Model Programming, Self-Evolving AI, and AI for Biology</title>
+  <desc id="desc">Three connected research directions. Model Programming develops executable ways to extend trained models. Self-Evolving AI studies feedback-driven, independently verified model updates. AI for Biology connects multimodal biological data to virtual cells, intervention design, and experiments. A dashed arrow represents long-term experimental integration.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#8796A5"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#8A7AA8"/>
+    </marker>
+  </defs>
+  <rect width="1440" height="680" rx="22" fill="#F7F9FB"/>
+  <text x="64" y="48" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#718092">RESEARCH FRAMEWORK</text>
+  <text x="64" y="94" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#263B50">From programmable models to evidence-driven discovery</text>
+
+  <!-- Model Programming -->
+  <rect x="56" y="132" width="408" height="342" rx="18" fill="#FFFFFF" stroke="#D9E2EA" stroke-width="1.5"/>
+  <rect x="56" y="132" width="408" height="7" rx="4" fill="#6F8EAD"/>
+  <text x="84" y="177" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#6F8EAD">01 · METHOD</text>
+  <text x="84" y="218" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#263B50">Model Programming</text>
+  <text x="84" y="251" font-family="Arial, sans-serif" font-size="16" fill="#607184">Make trained models programmable.</text>
+  <rect x="82" y="302" width="102" height="72" rx="10" fill="#EEF3F8" stroke="#D7E1EA"/>
+  <rect x="209" y="302" width="102" height="72" rx="10" fill="#EEF3F8" stroke="#D7E1EA"/>
+  <rect x="336" y="302" width="102" height="72" rx="10" fill="#EEF3F8" stroke="#D7E1EA"/>
+  <text x="133" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#486681">Program</text>
+  <text x="260" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#486681">Model</text>
+  <text x="387" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#486681">Reusable</text>
+  <text x="387" y="354" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#486681">capability</text>
+  <path d="M187 338 H204 M199 333 L204 338 L199 343" fill="none" stroke="#8B9BAA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M314 338 H331 M326 333 L331 338 L326 343" fill="none" stroke="#8B9BAA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="420" font-family="Arial, sans-serif" font-size="14" fill="#7A8998">Explicit · composable · reusable · testable</text>
+
+  <!-- Arrow 1 -->
+  <path d="M470 300 H507" fill="none" stroke="#8796A5" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="489" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#7A8998">updates</text>
+
+  <!-- Self-Evolving AI -->
+  <rect x="516" y="132" width="408" height="342" rx="18" fill="#FFFFFF" stroke="#D9E2EA" stroke-width="1.5"/>
+  <rect x="516" y="132" width="408" height="7" rx="4" fill="#8A7AA8"/>
+  <text x="544" y="177" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#8A7AA8">02 · SYSTEM</text>
+  <text x="544" y="218" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#263B50">Self-Evolving AI</text>
+  <text x="544" y="251" font-family="Arial, sans-serif" font-size="16" fill="#607184">Turn experience into verified updates.</text>
+  <rect x="544" y="300" width="150" height="54" rx="9" fill="#F2EFF7" stroke="#E0D9EA"/>
+  <rect x="746" y="300" width="150" height="54" rx="9" fill="#F2EFF7" stroke="#E0D9EA"/>
+  <rect x="544" y="378" width="150" height="54" rx="9" fill="#F2EFF7" stroke="#E0D9EA"/>
+  <rect x="746" y="378" width="150" height="54" rx="9" fill="#F2EFF7" stroke="#E0D9EA"/>
+  <text x="619" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#66577F">Experience</text>
+  <text x="821" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#66577F">Candidate update</text>
+  <text x="619" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#66577F">Retain / revert</text>
+  <text x="821" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#66577F">Independent test</text>
+  <path d="M696 327 H739 M733 322 L739 327 L733 332" fill="none" stroke="#9A8CB3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M821 359 V371 M816 365 L821 371 L826 365" fill="none" stroke="#9A8CB3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M744 405 H701 M707 400 L701 405 L707 410" fill="none" stroke="#9A8CB3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="544" y="455" font-family="Arial, sans-serif" font-size="13" fill="#7A8998">Feedback · validation · capability retention</text>
+
+  <!-- Arrow 2 -->
+  <path d="M930 300 H967" fill="none" stroke="#8796A5" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="949" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#7A8998">application</text>
+
+  <!-- AI for Biology -->
+  <rect x="976" y="132" width="408" height="342" rx="18" fill="#FFFFFF" stroke="#D9E2EA" stroke-width="1.5"/>
+  <rect x="976" y="132" width="408" height="7" rx="4" fill="#6D968D"/>
+  <text x="1004" y="177" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#6D968D">03 · SCIENTIFIC DOMAIN</text>
+  <text x="1004" y="218" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#263B50">AI for Biology</text>
+  <text x="1004" y="251" font-family="Arial, sans-serif" font-size="16" fill="#607184">Connect models with experiments.</text>
+  <rect x="1002" y="302" width="82" height="72" rx="9" fill="#EEF5F2" stroke="#D9E7E1"/>
+  <rect x="1096" y="302" width="82" height="72" rx="9" fill="#EEF5F2" stroke="#D9E7E1"/>
+  <rect x="1190" y="302" width="82" height="72" rx="9" fill="#EEF5F2" stroke="#D9E7E1"/>
+  <rect x="1284" y="302" width="74" height="72" rx="9" fill="#EEF5F2" stroke="#D9E7E1"/>
+  <text x="1043" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#4E766D">Data</text>
+  <text x="1137" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#4E766D">Virtual</text>
+  <text x="1137" y="351" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#4E766D">cell</text>
+  <text x="1231" y="333" text-anchor="middle" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" fill="#4E766D">Intervention</text>
+  <text x="1321" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#4E766D">Experiment</text>
+  <path d="M1087 338 H1092 M1088 333 L1093 338 L1088 343" fill="none" stroke="#91A99F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1181 338 H1186 M1182 333 L1187 338 L1182 343" fill="none" stroke="#91A99F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1275 338 H1280 M1276 333 L1281 338 L1276 343" fill="none" stroke="#91A99F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1004" y="420" font-family="Arial, sans-serif" font-size="14" fill="#7A8998">Virtual cells · perturbations · intervention design</text>
+
+  <!-- Long-term feedback -->
+  <path d="M1180 476 C1180 548 720 548 720 480" fill="none" stroke="#8A7AA8" stroke-width="2" stroke-dasharray="7 7" marker-end="url(#arrow-purple)"/>
+  <rect x="494" y="525" width="452" height="34" rx="17" fill="#F7F9FB"/>
+  <text x="720" y="547" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#786A94">Experimental feedback · long-term integration</text>
+  <text x="720" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#33495F">From experimental evidence to reusable model capabilities</text>
+  <text x="720" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#7A8998">The full integration of these research directions remains a long-term goal.</text>
+</svg>

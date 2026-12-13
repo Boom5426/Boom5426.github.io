@@ -1,10 +1,10 @@
 # main links (same order as the sections on the page)
 main:
-  - title: "News"
-    url: "/#news"
-
   - title: "Research"
     url: "/#research"
+
+  - title: "News"
+    url: "/#news"
 
   - title: "Publications"
     url: "/#publications"
@@ -26,11 +26,11 @@ main:
 
 # Chinese page (/zh/), same sections
 main_zh:
-  - title: "动态"
-    url: "/zh/#news"
-
   - title: "研究"
     url: "/zh/#research"
+
+  - title: "动态"
+    url: "/zh/#news"
 
   - title: "论文"
     url: "/zh/#publications"
