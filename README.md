@@ -81,10 +81,9 @@ in dark mode), and export both formats.
 
 ## Research figure
 
-`images/research_loop.webp` (2400 px), `research_loop_1200.webp` and `research_loop_vertical.webp` (phones)
-are exported from the CV figure, so the homepage and the CV show the same picture; do not edit them by hand.
-The source is `make_research_loop.py` in the CV project (outside this repository), drawn as SVG and
-rendered at 3x (wide) and 2x (vertical) with `LOOP=rsi`; Pillow then writes the WebP files.
+`images/research_vision_2026.webp` (2400 px) and `research_vision_2026_1200.webp` are exported from the CV figure,
+so the homepage and the CV show the same picture; do not edit them by hand. The source is `make_research_vision.py`
+in the CV project (outside this repository), drawn as SVG and rendered at 3x; Pillow then writes the WebP files.
 
 When the image heights change, update the `width`/`height` attributes of the figure in `_pages/about.md`
 and `_pages/zh.md`.
