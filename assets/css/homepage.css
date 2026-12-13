@@ -207,6 +207,18 @@ html { scroll-behavior: smooth; }
   text-decoration: none;
 }
 .repo-stars span { color: #997437; }
+/* Keep repository stars aligned and on one line across long titles. */
+.software-table { width: 100%; table-layout: fixed; }
+.software-table th:first-child, .software-table td:first-child { width: 25%; }
+.software-table th:nth-child(2), .software-table td:nth-child(2) { width: 65%; }
+.software-table th:last-child, .software-table td:last-child {
+  width: 10%;
+  text-align: right;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.software-table td:last-child .repo-stars { justify-content: flex-end; }
+
 .stats-note { margin-top: -.5rem; color: #748091; font-size: .7em; }
 .pub-group {
   margin: 1.1rem 0 .1rem;
@@ -297,6 +309,8 @@ html { scroll-behavior: smooth; }
     border-bottom: 1px solid #e3e7ee;
   }
   .software-table td { display: block; padding: 0; border: 0; }
+  .software-table td { width: auto !important; }
+  .software-table td:last-child { text-align: right; }
   .software-table td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; color: #667080; font-size: .9em; }
   .software-table td:nth-child(3) { grid-column: 2; grid-row: 1; }
   .paper-box { grid-template-columns: minmax(0, 1fr); gap: .7rem; padding: .9rem 0; }
