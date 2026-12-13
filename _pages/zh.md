@@ -2,17 +2,17 @@
 permalink: /zh/
 lang: zh
 title: "中文主页"
-description: "李波，澳门大学计算机科学博士生、新加坡国立大学访问博士生，研究自我进化人工智能、模型编程与闭环科学发现，重要应用包括多模态虚拟细胞与干预设计。"
+description: "李波，澳门大学计算机科学博士生、新加坡国立大学访问博士生。研究通过模型编程与闭环科学发现实现自我进化人工智能，以多模态虚拟细胞与干预设计为首个科学验证场景。"
 author_profile: true
 ---
 
-<h1 class="screen-reader-text">李波 Bo Li — 通过模型编程与闭环发现实现自我进化人工智能</h1>
+<h1 class="screen-reader-text">李波 Bo Li — 通过模型编程与闭环科学发现实现自我进化人工智能</h1>
 <span class='anchor' id='about-me'></span>
 <div class="hero-block">
-  <div class="hero-kicker">{% include icon.html name="code" %}<span>研究愿景</span><span class="hero-topics">模型编程 · 闭环科学发现 · AI for Biology</span></div>
+  <div class="hero-kicker">{% include icon.html name="code" %}<span>研究愿景</span><span class="hero-topics">自我进化 AI · 模型编程 · 闭环科学发现</span></div>
   <div class="hero-title">自我进化人工智能</div>
-  <div class="hero-subtitle">通过模型编程与闭环发现实现持续能力提升</div>
-  <p class="hero-copy">我的研究关注 AI 如何将一次任务中的经验转化为能够长期保留、迁移和组合的模型能力。我探索可执行的模型编程方法，研究 AI 能否学会更有效地修改模型，并检验模型更新是否真正改善后续科学决策。多模态虚拟细胞是这一研究的重要应用与验证场景。</p>
+  <div class="hero-subtitle">通过模型编程与闭环科学发现实现持续能力提升</div>
+  <p class="hero-copy">我研究 AI 如何通过与外部世界交互获得证据，并利用这些证据改进自身模型。目标不只是解决单次任务，而是将发现转化为可迁移、可长期保留的模型能力，使后续决策持续改善。我重点探索通过模型编程实现可验证的模型内部更新，并以多模态虚拟细胞作为首个科学验证场景，兼顾工程设计与软件系统等更广泛的应用。</p>
   <div class="hero-affiliations">
     <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>澳门大学</strong></a>（导师 <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>；联合导师 <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>）</span>
     <span>{% include icon.html name="globe-asia" %}访问 <a href="https://www.nus.edu.sg/"><strong>新加坡国立大学</strong></a>（合作导师 <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>）</span>
@@ -21,47 +21,46 @@ author_profile: true
 
 ## {% include icon.html name="flask" class="h-icon" %}研究方向 {#research}
 
-<p class="research-intro"><strong>AI 能否把一次任务中的经验转化为持久能力，并逐渐学会如何更有效地改进模型？</strong> 我的研究围绕模型编程、从模型编辑经验中学习，以及闭环科学发现展开。关键不只是单次任务性能，而是独立验证新能力能否迁移、已有能力能否保留，以及后续科学决策能否真正改善。</p>
+<p class="research-intro"><strong>AI 能否将对外部世界的主动发现，转化为自身持久的能力提升，并在下一轮做出更好的决策？</strong> 预测结果、获取新证据与提升模型内部能力是三件不同的事。我的核心假设是：真实反馈可以暴露能力缺口，而经过针对性修改和独立验证的模型更新，能够形成可保留、可迁移的能力，从而让科学发现与模型改进相互促进。</p>
 
 <figure class="research-figure">
-  <a href="{{ '/images/research_loop_v5.svg' | relative_url }}" title="查看完整研究框架图">
-    <picture>
-      <source media="(max-width: 42em)" srcset="{{ '/images/research_loop_v5_vertical.svg' | relative_url }}" width="760" height="1730" type="image/svg+xml">
-      <img src="{{ '/images/research_loop_v5.svg' | relative_url }}" width="1440" height="650" loading="lazy" decoding="async"
-           alt="MODEL、DISCOVER、EVOLVE 研究框架：当前模型具备表征、推理、预测与设计能力；根据目标和约束选择实验并产生新证据；模型编程修改权重、模块或计算路径；独立验证后的模型进入下一轮。虚线代表学习如何更有效地生成模型程序这一独立研究问题。多模态虚拟细胞是应用示例。">
-    </picture>
+  <a href="{{ '/images/research_vision_2026.avif' | relative_url }}" title="查看完整研究框架图">
+    <img src="{{ '/images/research_vision_2026.avif' | relative_url }}" width="1200" height="675" loading="eager" decoding="async"
+         alt="自我进化 AI 闭环框架：MODEL 建模当前状态及候选干预效果；DISCOVER 根据目标和约束选择并执行干预，获得真实结果和证据；EVOLVE 识别能力缺口，通过模型编程修改权重、模块或路由，并验证新能力和原有能力保持情况；经过验证的改进模型进入下一轮。多模态虚拟细胞是一个应用示例。">
   </a>
-  <figcaption><strong>研究愿景：MODEL → DISCOVER → EVOLVE。</strong> 目标与约束决定下一步实验，新证据指导模型编程，只有通过独立验证的更新才能进入下一轮。图内虚线表示另一个独立问题：程序生成器能否从成功和失败的编辑中学习，变得更善于改进模型？</figcaption>
+  <figcaption><strong>研究框架：MODEL → DISCOVER → EVOLVE。</strong> 建模当前状态和候选干预效应，根据目标选择并执行干预，再从真实结果中识别能力缺口，通过模型编程完成更新和独立验证，改进后的模型进入下一轮。外部系统状态的变化与模型自身能力的变化需要严格区分。</figcaption>
 </figure>
+
+<p class="research-aims-note">上图展示的是系统的<strong>运行闭环</strong>；下面三个研究目标回答的是相互关联的科学问题，并不与三个运行模块机械对应。</p>
 
 <ol class="research-strands">
   <li class="strand stage-a">
-    <div class="strand-label">{% include icon.html name="code" %}<span>目标一 · 模型编程</span></div>
+    <div class="strand-label">{% include icon.html name="code" %}<span>目标一 · 持久的模型能力</span></div>
     <div class="strand-body">
-      <h3>可执行模型程序能否带来可迁移、可组合且可保留的新能力？</h3>
-      <p>研究通过程序分析训练后模型，并修改权重、模块或计算路径。重点检验模型能否独立使用新技能、跨模型复用与组合技能，同时保留原有能力。权重空间编程是其中一条已经开展的具体路线。</p>
+      <h3>模型程序能否安装可迁移、可组合且可持续保留的新技能？</h3>
+      <p>研究通过可执行程序修改训练后模型的权重、模块或计算路由，使模型在推理时能够独立使用新能力。将在未见任务、独立训练的目标模型及连续多次更新中评估迁移、组合与遗忘，并与参数增量复制、微调、适配器以及外部记忆等方法，在信息与计算预算匹配的条件下比较。</p>
       <div class="research-work">
         <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a>
-        <span>权重空间编程 · 已有研究</span>
+        <span>权重空间编程 · 已有研究基础</span>
       </div>
     </div>
   </li>
   <li class="strand stage-b">
     <div class="strand-label">{% include icon.html name="project-diagram" %}<span>目标二 · 学会改进模型</span><span class="research-focus">当前重点</span></div>
     <div class="strand-body">
-      <h3>AI 能否变得更善于编辑模型，而不只是更善于解决任务？</h3>
-      <p>明确区分目标模型的任务能力与程序生成器的编辑能力。在相同任务、数据、尝试次数与算力预算下，比较原始与经过学习的编辑器能否更可靠地改进新模型。递归自我改进是需要额外独立验证的后续假设。</p>
+      <h3>AI 能否越来越擅长改进模型，而不仅是更擅长完成任务？</h3>
+      <p>明确区分提出修改的编辑器与真正执行任务的目标模型。利用成功和失败的编辑记录、能力收益、遗忘损失及计算成本，学习更有效的模型修改策略。在相同证据、尝试次数和预算下比较固定与学习后的编辑器，并通过禁止检索历史补丁的测试区分真正的编辑能力与答案复用。递归自我改进是有条件、需要独立验证的后续研究。</p>
       <div class="research-work">
         <a href="https://arxiv.org/abs/2611.07319">WeightLoop</a>
-        <span>相关合作预印本</span>
+        <span>迭代模型改进相关研究</span>
       </div>
     </div>
   </li>
   <li class="strand stage-c">
-    <div class="strand-label">{% include icon.html name="microscope" %}<span>目标三 · 闭环科学发现</span></div>
+    <div class="strand-label">{% include icon.html name="microscope" %}<span>目标三 · 科学决策价值</span></div>
     <div class="strand-body">
-      <h3>新获得的模型能力，能否改善下一轮真实科学实验的决策？</h3>
-      <p>以多模态虚拟细胞为重点场景，在固定实验预算下比较检索相似实验、预测后排序和直接候选评分等策略。通过独立测量结果与前瞻性实验，检验经过验证的模型更新能否改善不同细胞情境下的干预选择。</p>
+      <h3>经过验证的模型能力提升，能否改善真实干预决策？</h3>
+      <p>以多模态虚拟细胞为首个验证场景，给定细胞状态、目标表型及实验约束，研究基因与药物干预的选择。比较检索、预测后排序与直接目标条件选择等路线，固定候选集与实验预算，在结果揭示前锁定推荐，并利用独立实测和后续实验比较模型编程、记忆更新与常规微调的决策收益及跨场景可复现性。</p>
       <div class="research-work">
         <a href="https://boom5426.github.io/VCDesign-CED/">VCDesign</a>
         <a href="https://qsong-github.github.io/MVCBench/">MVCBench</a>
@@ -74,15 +73,15 @@ author_profile: true
 </ol>
 
 <div class="research-next" id="vision">
-  <span class="research-next-label">如何判断研究真正成功？</span>
+  <span class="research-next-label">什么证据才能证明研究成功？</span>
   <ul>
-    <li><strong>迁移与保持：</strong> 新能力能用于未见过的组合任务及独立训练的模型，且不破坏已有技能。</li>
-    <li><strong>编辑能力提升：</strong> 在证据和计算预算匹配时，学习后的程序生成器比固定生成器更可靠地改进新模型。</li>
-    <li><strong>科学决策收益：</strong> 在相同实验预算下，更新后的模型选择的干预能带来更好的独立实测结果。</li>
+    <li><strong>持久能力：</strong> 新技能可迁移至未见任务及独立模型，在多轮修改后仍能保持此前能力。</li>
+    <li><strong>模型编辑能力提升：</strong> 在证据和计算预算匹配时，学习后的编辑器比固定编辑器更可靠地改进新模型；单次任务分数提升并不足以证明这一点。</li>
+    <li><strong>真实科学收益：</strong> 相同实验成本下，更新后的模型选择的干预具有更高、可独立复现的实测价值，且不存在结果泄露。</li>
   </ul>
 </div>
 
-<p class="research-foundations"><strong>既有研究基础。</strong><a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a> 提供可执行权重程序的初步技术证据；<a href="https://www.nature.com/articles/s41467-026-80303-3">MVCBench</a>、<a href="https://www.nature.com/articles/s41467-025-67479-w">PhenoProfiler</a> 和 <a href="https://www.nature.com/articles/s41467-025-63185-9">SpaIM</a> 构成多模态生物学建模的已发表研究基础；PertResolve、DrugDis 和 VCDesign 进一步探索测量可靠性、效应评估与目标导向干预设计。</p>
+<p class="research-foundations"><strong>既有研究基础。</strong>我作为 <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a> 的共同第一作者，参与了可执行权重空间程序的开发与评估。以第一或共同第一作者身份完成的 <em>Nature Communications</em> 研究 <a href="https://www.nature.com/articles/s41467-026-80303-3">MVCBench</a>、<a href="https://www.nature.com/articles/s41467-025-67479-w">PhenoProfiler</a> 与 <a href="https://www.nature.com/articles/s41467-025-63185-9">SpaIM</a> 奠定多模态生物学建模基础；PertResolve、DrugDis 与 VCDesign 则进一步涉及测量可靠性、情境依赖效应评价与目标导向干预设计。</p>
 
 ## {% include icon.html name="bullhorn" class="h-icon" %}近期动态 {#news}
 

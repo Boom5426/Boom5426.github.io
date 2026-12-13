@@ -8,7 +8,7 @@
 # Site Settings
 title                    : "Bo Li 李波"
 tagline                  : "Self-Evolving AI through Model Programming and Closed-Loop Discovery"
-description              : "Bo Li, University of Macau Ph.D. candidate and visiting Ph.D. student at NUS. Research on Self-Evolving AI through Model Programming and Closed-Loop Discovery, with multimodal virtual cells and intervention design as major scientific applications."
+description              : "Bo Li, University of Macau Ph.D. candidate and NUS visiting researcher. Studying evidence-guided Self-Evolving AI, Model Programming, durable model capabilities, and closed-loop scientific discovery; multimodal virtual cells are the first testbed."
 url                      : "https://boom5426.github.io"
 baseurl                  : ""
 repository               : "Boom5426/Boom5426.github.io"
@@ -28,8 +28,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Bo Li 李波"
   avatar           : "images/CV_me.jpg"
-  bio              : "Ph.D. candidate · University of Macau<br>Visiting Ph.D. student · National University of Singapore<br>Self-Evolving AI · Model Programming · Scientific Discovery"
-  bio_zh           : "澳门大学计算机科学博士生<br>新加坡国立大学访问博士生<br>自我进化 AI · 模型编程 · 科学发现"
+  bio              : "Ph.D. candidate · University of Macau<br>Visiting Ph.D. student · National University of Singapore<br>Self-Evolving AI · Model Programming · Closed-Loop Discovery"
+  bio_zh           : "澳门大学计算机科学博士生<br>新加坡国立大学访问博士生<br>自我进化 AI · 模型编程 · 闭环科学发现"
   location         : "Singapore / Macau"
   location_zh      : "新加坡 / 澳门"
   employer         :

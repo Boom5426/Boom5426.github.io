@@ -388,3 +388,19 @@ html { scroll-behavior: smooth; }
   .research-intro strong, .research-foundations strong { color: #DBE5F2; }
   .research-foundations { color: #A5B0BF; border-top-color: #2d3440; }
 }
+
+
+/* Research aims are evidence questions, not the three MODEL–DISCOVER–EVOLVE runtime stages. */
+.research-aims-note {
+  margin: .9rem 0 .6rem;
+  padding: .55rem .7rem;
+  border-left: 2px solid #becddd;
+  color: #526274;
+  font-size: .83em;
+  line-height: 1.55;
+}
+.research-strands .strand-label { color: #345572; }
+@media (prefers-color-scheme: dark) {
+  .research-aims-note { color: #adbaca; border-left-color: #516782; }
+  .research-strands .strand-label { color: #abc8e6; }
+}
