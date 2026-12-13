@@ -16,7 +16,7 @@ redirect_from:
   <div class="hero-subtitle">Through Model Programming and Closed-Loop Discovery</div>
   <p class="hero-copy">I study how AI can learn from acting in the world—and use the resulting evidence to improve its own models. The goal is not just to solve individual tasks, but to turn discoveries into transferable, lasting capabilities that lead to better decisions in subsequent rounds. I develop Model Programming methods for verified internal model updates, with multimodal virtual cells as the first scientific testbed and broader applications in engineering and software systems.</p>
   <div class="hero-affiliations">
-    <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>University of Macau</strong></a> (advisor <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>; co-advisor <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>)</span>
+    <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>University of Macau</strong></a> (advisor <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>; co-advisor <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>, Purdue University)</span>
     <span>{% include icon.html name="globe-asia" %}Visiting <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> (host <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>)</span>
   </div>
 </div>
