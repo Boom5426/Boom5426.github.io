@@ -33,57 +33,6 @@ redirect_from:
   <figcaption><strong>Research framework: MODEL → DISCOVER → EVOLVE.</strong> Predict what candidate actions will do; select and execute goal-directed interventions under a budget; turn the observed evidence into verified model programs that must transfer and persist. DISCOVER changes the external system, EVOLVE changes the model itself. Multimodal virtual cells are the first scientific testbed; capability tests run from small networks to open-weight language models.</figcaption>
 </figure>
 
-<p class="research-aims-note">The loop above describes how the system operates. The three <strong>research aims</strong> below test the underlying scientific claims; they are connected questions, not three independent pipeline modules.</p>
-
-<ol class="research-strands">
-  <li class="strand stage-a">
-    <div class="strand-label">{% include icon.html name="code" %}<span>AIM 1 · DURABLE MODEL CAPABILITIES</span></div>
-    <div class="strand-body">
-      <h3>Can model programs install new skills that transfer, compose, and persist?</h3>
-      <p>I investigate executable changes to model weights, modules, or routing, so an updated model can use a new skill independently at inference time. Across new tasks and independently trained target models, I will test skill transfer, composition, and retention after repeated updates, against fine-tuning/adapters, copied parameter changes, and external memory under matched budgets.</p>
-      <div class="research-work">
-        <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a>
-        <span>Weight-space programming · prior foundation</span>
-      </div>
-    </div>
-  </li>
-  <li class="strand stage-b">
-    <div class="strand-label">{% include icon.html name="project-diagram" %}<span>AIM 2 · LEARNING TO IMPROVE</span><span class="research-focus">Current focus</span></div>
-    <div class="strand-body">
-      <h3>Can AI get better at improving models—not merely better at solving tasks?</h3>
-      <p>I distinguish the <em>editor</em> that proposes model changes from the <em>target model</em> that performs tasks. Successful and failed edits, forgetting, and compute costs can guide the editor's learning. I will compare learned and fixed editors on unseen targets under identical evidence and budgets, including tests without retrieval of historical patches. Recursive self-improvement is a conditional next step, not an assumed result.</p>
-      <div class="research-work">
-        <a href="https://arxiv.org/abs/2611.07319">WeightLoop</a>
-        <span>Related research on iterative model improvement</span>
-      </div>
-    </div>
-  </li>
-  <li class="strand stage-c">
-    <div class="strand-label">{% include icon.html name="microscope" %}<span>AIM 3 · SCIENTIFIC DECISION VALUE</span></div>
-    <div class="strand-body">
-      <h3>Do verified model improvements lead to better real-world intervention decisions?</h3>
-      <p>Multimodal virtual cells are the first testbed. Given cell context, desired phenotypes, and experimental constraints, I study genetic and drug interventions chosen through retrieval, prediction-based ranking, or direct goal-conditioned selection. With matched candidates and fixed budgets, I will use held-out and prospective outcomes to compare model programming with memory-only updates and fine-tuning—and test whether improved decisions replicate in new contexts.</p>
-      <div class="research-work">
-        <a href="https://boom5426.github.io/VCDesign-CED/">VCDesign</a>
-        <a href="https://qsong-github.github.io/MVCBench/">MVCBench</a>
-        <a href="https://phenoprofiler.org/">PhenoProfiler</a>
-        <a href="https://boom5426.github.io/PertResolve/">PertResolve</a>
-        <a href="https://boom5426.github.io/DrugDis/">DrugDis</a>
-      </div>
-    </div>
-  </li>
-</ol>
-
-<div class="research-next" id="vision">
-  <span class="research-next-label">What evidence would establish success?</span>
-  <ul>
-    <li><strong>Lasting capabilities:</strong> transferable skills on unseen tasks and models, with previous skills retained after further updates.</li>
-    <li><strong>Better editing competence:</strong> learned editors produce more beneficial model changes than fixed editors under matched evidence and compute; improved task scores alone do not establish this claim.</li>
-    <li><strong>Scientific value:</strong> updated models select interventions with higher independent, reproducible benefit at the same experimental cost, without outcome leakage.</li>
-  </ul>
-</div>
-
-<p class="research-foundations"><strong>Research foundations.</strong> As a joint first author of <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a>, I helped develop and evaluate executable weight-space programs. My first/co-first-author <em>Nature Communications</em> studies <a href="https://www.nature.com/articles/s41467-026-80303-3">MVCBench</a>, <a href="https://www.nature.com/articles/s41467-025-67479-w">PhenoProfiler</a>, and <a href="https://www.nature.com/articles/s41467-025-63185-9">SpaIM</a> provide foundations in multimodal biological modeling. PertResolve, DrugDis, and VCDesign extend this work toward measurement reliability, context-sensitive evaluation, and goal-directed intervention design.</p>
 
 ## {% include icon.html name="bullhorn" class="h-icon" %}News {#news}
 

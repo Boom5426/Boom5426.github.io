@@ -31,57 +31,6 @@ author_profile: true
   <figcaption><strong>研究框架：MODEL → DISCOVER → EVOLVE。</strong> 预测候选动作的效果；在预算约束下选择并执行目标导向的干预；把观测到的证据转化为经过验证、可迁移且可保留的模型程序。DISCOVER 改变的是外部系统，EVOLVE 改变的是模型自身。多模态虚拟细胞是第一个科学测试场景，能力测试从小网络扩展到开源大模型。</figcaption>
 </figure>
 
-<p class="research-aims-note">上图展示的是系统的<strong>运行闭环</strong>；下面三个研究目标回答的是相互关联的科学问题，并不与三个运行模块机械对应。</p>
-
-<ol class="research-strands">
-  <li class="strand stage-a">
-    <div class="strand-label">{% include icon.html name="code" %}<span>目标一 · 持久的模型能力</span></div>
-    <div class="strand-body">
-      <h3>模型程序能否安装可迁移、可组合且可持续保留的新技能？</h3>
-      <p>研究通过可执行程序修改训练后模型的权重、模块或计算路由，使模型在推理时能够独立使用新能力。将在未见任务、独立训练的目标模型及连续多次更新中评估迁移、组合与遗忘，并与参数增量复制、微调、适配器以及外部记忆等方法，在信息与计算预算匹配的条件下比较。</p>
-      <div class="research-work">
-        <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a>
-        <span>权重空间编程 · 已有研究基础</span>
-      </div>
-    </div>
-  </li>
-  <li class="strand stage-b">
-    <div class="strand-label">{% include icon.html name="project-diagram" %}<span>目标二 · 学会改进模型</span><span class="research-focus">当前重点</span></div>
-    <div class="strand-body">
-      <h3>AI 能否越来越擅长改进模型，而不仅是更擅长完成任务？</h3>
-      <p>明确区分提出修改的编辑器与真正执行任务的目标模型。利用成功和失败的编辑记录、能力收益、遗忘损失及计算成本，学习更有效的模型修改策略。在相同证据、尝试次数和预算下比较固定与学习后的编辑器，并通过禁止检索历史补丁的测试区分真正的编辑能力与答案复用。递归自我改进是有条件、需要独立验证的后续研究。</p>
-      <div class="research-work">
-        <a href="https://arxiv.org/abs/2611.07319">WeightLoop</a>
-        <span>迭代模型改进相关研究</span>
-      </div>
-    </div>
-  </li>
-  <li class="strand stage-c">
-    <div class="strand-label">{% include icon.html name="microscope" %}<span>目标三 · 科学决策价值</span></div>
-    <div class="strand-body">
-      <h3>经过验证的模型能力提升，能否改善真实干预决策？</h3>
-      <p>以多模态虚拟细胞为首个验证场景，给定细胞状态、目标表型及实验约束，研究基因与药物干预的选择。比较检索、预测后排序与直接目标条件选择等路线，固定候选集与实验预算，在结果揭示前锁定推荐，并利用独立实测和后续实验比较模型编程、记忆更新与常规微调的决策收益及跨场景可复现性。</p>
-      <div class="research-work">
-        <a href="https://boom5426.github.io/VCDesign-CED/">VCDesign</a>
-        <a href="https://qsong-github.github.io/MVCBench/">MVCBench</a>
-        <a href="https://phenoprofiler.org/">PhenoProfiler</a>
-        <a href="https://boom5426.github.io/PertResolve/">PertResolve</a>
-        <a href="https://boom5426.github.io/DrugDis/">DrugDis</a>
-      </div>
-    </div>
-  </li>
-</ol>
-
-<div class="research-next" id="vision">
-  <span class="research-next-label">什么证据才能证明研究成功？</span>
-  <ul>
-    <li><strong>持久能力：</strong> 新技能可迁移至未见任务及独立模型，在多轮修改后仍能保持此前能力。</li>
-    <li><strong>模型编辑能力提升：</strong> 在证据和计算预算匹配时，学习后的编辑器比固定编辑器更可靠地改进新模型；单次任务分数提升并不足以证明这一点。</li>
-    <li><strong>真实科学收益：</strong> 相同实验成本下，更新后的模型选择的干预具有更高、可独立复现的实测价值，且不存在结果泄露。</li>
-  </ul>
-</div>
-
-<p class="research-foundations"><strong>既有研究基础。</strong>我作为 <a href="https://github.com/Gen-Verse/WeightCode">WeightCode</a> 的共同第一作者，参与了可执行权重空间程序的开发与评估。以第一或共同第一作者身份完成的 <em>Nature Communications</em> 研究 <a href="https://www.nature.com/articles/s41467-026-80303-3">MVCBench</a>、<a href="https://www.nature.com/articles/s41467-025-67479-w">PhenoProfiler</a> 与 <a href="https://www.nature.com/articles/s41467-025-63185-9">SpaIM</a> 奠定多模态生物学建模基础；PertResolve、DrugDis 与 VCDesign 则进一步涉及测量可靠性、情境依赖效应评价与目标导向干预设计。</p>
 
 ## {% include icon.html name="bullhorn" class="h-icon" %}近期动态 {#news}
 
