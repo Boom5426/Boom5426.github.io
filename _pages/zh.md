@@ -12,7 +12,7 @@ author_profile: true
   <div class="hero-kicker">{% include icon.html name="code" %}<span>研究愿景</span><span class="hero-topics">自我进化 AI · 模型编程 · 闭环科学发现</span></div>
   <div class="hero-title">自我进化人工智能</div>
   <div class="hero-subtitle">通过模型编程与闭环科学发现实现持续能力提升</div>
-  <p class="hero-copy">我研究 AI 如何通过与外部世界交互获得证据，并利用这些证据改进自身模型。目标不只是解决单次任务，而是将发现转化为可迁移、可长期保留的模型能力，使后续决策持续改善。我重点探索通过模型编程实现可验证的模型内部更新，并以多模态虚拟细胞作为首个科学验证场景，兼顾工程设计与软件系统等更广泛的应用。</p>
+  <p class="hero-copy">我研究自我进化 AI：让 AI 系统行动、观察结果，并把这些证据转化为对自身模型持久且经过验证的改进。我开发模型编程方法，直接编辑已训练模型以加入可迁移、可保留的新技能，并在闭环科学发现中检验它们，首先应用于细胞生物学。</p>
   <div class="hero-affiliations">
     <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>澳门大学</strong></a>（导师 <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>；联合导师 <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>，普渡大学）</span>
     <span>{% include icon.html name="globe-asia" %}访问 <a href="https://www.nus.edu.sg/"><strong>新加坡国立大学</strong></a>（合作导师 <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>）</span>
@@ -21,7 +21,7 @@ author_profile: true
 
 ## {% include icon.html name="flask" class="h-icon" %}研究方向 {#research}
 
-<p class="research-intro"><strong>AI 能否将对外部世界的主动发现，转化为自身持久的能力提升，并在下一轮做出更好的决策？</strong> 预测结果、获取新证据与提升模型内部能力是三件不同的事。我的核心假设是：真实反馈可以暴露能力缺口，而经过针对性修改和独立验证的模型更新，能够形成可保留、可迁移的能力，从而让科学发现与模型改进相互促进。</p>
+<p class="research-intro"><strong>AI 能否将对外部世界的主动发现，转化为自身持久的能力提升，并在下一轮做出更好的决策？</strong> 关键不在于系统做了多少次更新，而在于一次发现能否帮助模型在另一个问题上做出更好的判断。</p>
 
 <figure class="research-figure">
   <a href="{{ '/images/research_vision_2026.webp' | relative_url }}" title="查看完整研究框架图">

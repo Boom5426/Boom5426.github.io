@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-21",
   "repositories": {
     "Gen-Verse/WeightCode": {
-      "stars": 65,
-      "url": "https://github.com/Gen-Verse/WeightCode"
+      "stars": 72,
+      "url": "https://github.com/Gen-Verse/Weight-Intelligence"
     },
     "QSong-github/MVCBench": {
       "stars": 10,
@@ -18,19 +18,19 @@
       "url": "https://github.com/Boom5426/VCDesign"
     },
     "Boom5426/Nature-Paper-Skills": {
-      "stars": 725,
+      "stars": 739,
       "url": "https://github.com/Boom5426/Nature-Paper-Skills"
     },
     "QSong-github/DrugClaw": {
-      "stars": 121,
+      "stars": 122,
       "url": "https://github.com/QSong-github/DrugClaw"
     },
     "Boom5426/Awesome-Virtual-Cell": {
-      "stars": 346,
+      "stars": 348,
       "url": "https://github.com/Boom5426/Awesome-Virtual-Cell"
     },
     "Boom5426/Awesome-Weight-Space-Programming": {
-      "stars": 31,
+      "stars": 41,
       "url": "https://github.com/Boom5426/Awesome-Weight-Space-Programming"
     }
   }

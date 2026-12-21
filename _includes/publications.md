@@ -12,7 +12,7 @@
 
 <span class="venue venue-published">Nature Communications</span> (2026) &nbsp;·&nbsp; [Project](https://qsong-github.github.io/MVCBench/) &nbsp;·&nbsp; [Paper](https://www.nature.com/articles/s41467-026-80303-3) &nbsp;·&nbsp; [Code](https://github.com/QSong-github/MVCBench) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/MVCBench) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="mvcbench">BibTeX</button>
 
-{% if include.lang == "zh" %}**简介**：在化合物、细胞系、实验板和数据集四种分布偏移下，评测基于图像与基于表达的扰动预测。{% else %}**TL;DR**: Benchmarks image- and expression-based perturbation prediction under compound, cell-line, plate and dataset shifts.{% endif %}
+{% if include.lang == "zh" %}**简介**：检验基于图像和基于表达的模型，能否在新化合物、新细胞系和新数据集上预测药物对细胞的作用。{% else %}**TL;DR**: Tests whether image- and expression-based models predict drug effects on new compounds, cell lines and datasets.{% endif %}
 
 </div></div>
 
@@ -25,7 +25,7 @@
 
 <span class="venue venue-published">Nature Communications</span> **17**, 793 (2026) &nbsp;·&nbsp; [Paper](https://www.nature.com/articles/s41467-025-67479-w) &nbsp;·&nbsp; [Webserver](https://phenoprofiler.org/) &nbsp;·&nbsp; [Code](https://github.com/QSong-github/PhenoProfiler) &nbsp;·&nbsp; [arXiv](https://arxiv.org/abs/2502.19568) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="phenoprofiler">BibTeX</button>
 
-{% if include.lang == "zh" %}**简介**：直接从高内涵显微图像学习表型特征，不依赖人工设计的特征提取流程，用于化合物表型分析。{% else %}**TL;DR**: Learns phenotypic profiles directly from high-content microscopy images, without hand-crafted feature-extraction pipelines, for compound profiling.{% endif %}
+{% if include.lang == "zh" %}**简介**：直接从完整显微图像学习药物响应特征，无需多步骤图像分析流程。{% else %}**TL;DR**: Learns drug-response signatures directly from whole microscopy images, without multi-step analysis pipelines.{% endif %}
 
 </div></div>
 
@@ -38,7 +38,7 @@
 
 <span class="venue venue-published">Nature Communications</span> **16**, 7861 (2025) &nbsp;·&nbsp; [Paper](https://www.nature.com/articles/s41467-025-63185-9) &nbsp;·&nbsp; [Code](https://github.com/QSong-github/SpaIM) &nbsp;·&nbsp; [Data](https://zenodo.org/records/14741028) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="spaim">BibTeX</button>
 
-{% if include.lang == "zh" %}**简介**：把空间转录组中未测基因的插补视为从单细胞参考到空间数据的风格迁移。{% else %}**TL;DR**: Treats imputation of unmeasured genes in spatial transcriptomics as style transfer from single-cell references.{% endif %}
+{% if include.lang == "zh" %}**简介**：借助单细胞参考数据，补全空间转录组中未测量的基因。{% else %}**TL;DR**: Fills in unmeasured genes in spatial transcriptomics by transferring information from single-cell reference data.{% endif %}
 
 </div></div>
 
@@ -47,13 +47,13 @@
 <div class='paper-box' id='weightcode'><div class='paper-box-image'><div><div class="badge stage-a">Model Programming · Weight-Space Programming</div><a class="paper-figure-link" href="https://github.com/Gen-Verse/WeightCode/blob/main/assets/fig1.png" target="_blank" rel="noopener" title="WeightCode overview figure"><img src="https://raw.githubusercontent.com/Gen-Verse/WeightCode/main/assets/fig1.png" alt="WeightCode: executable weight-space programs install new capabilities into trained networks, rerun on other networks and support successive updates" loading="lazy" decoding="async" width="1241" height="676"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
-[WeightCode: Installing new capabilities into neural networks via weight-space programming](https://github.com/Gen-Verse/WeightCode)
+[WeightCode: Installing new capabilities into neural networks via weight-space programming](https://arxiv.org/abs/2611.25476)
 
 **Bo Li**<sup>†</sup>, Taoyong Cui<sup>†</sup>, Bob Zhang<sup>&#42;</sup>, Mengran Li, Chengyang Zhang, Yang Zhang, Pheng Ann Heng, Wanli Ouyang, Zhenfei Yin<sup>&#42;</sup>, Yingcheng Wu<sup>&#42;</sup>, Ling Yang<sup>&#42;</sup>
 
-<span class="venue venue-manuscript">Under review</span> 2026 &nbsp;·&nbsp; [Paper](https://github.com/Gen-Verse/WeightCode/blob/main/assets/WeightCode.pdf) &nbsp;·&nbsp; [Code](https://github.com/Gen-Verse/WeightCode) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/WeightCode) &nbsp;·&nbsp; [{% if include.lang == "zh" %}中文解读{% else %}Chinese overview{% endif %}](https://mp.weixin.qq.com/s/cfS8qTvAdV7k3qzXSdCqFA) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="weightcode">BibTeX</button>
+<span class="venue venue-preprint">arXiv</span> 2611.25476 (2026) &nbsp;·&nbsp; [Paper](https://arxiv.org/abs/2611.25476) &nbsp;·&nbsp; [Code](https://github.com/Gen-Verse/WeightCode) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/WeightCode) &nbsp;·&nbsp; [{% if include.lang == "zh" %}中文解读{% else %}Chinese overview{% endif %}](https://mp.weixin.qq.com/s/cfS8qTvAdV7k3qzXSdCqFA) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="weightcode">BibTeX</button>
 
-{% if include.lang == "zh" %}**简介**：冻结语言模型编写可执行权重程序，在无需梯度训练的情况下安装新能力。SCAN 组合泛化由 0% 提升至 99.8%；8 个示例使 BabyAI 拾取成功率由 0% 提升至 98.4%。程序在 5 个独立训练的 ViT 上保留源模型增益的 83–110%，且支持后续能力叠加。{% else %}**TL;DR**: Executable weight programs install capabilities without gradient training: SCAN exact match 0%→99.8%, and BabyAI pickup success 0%→98.4% from eight demonstrations. Replaying programs on five independently trained ViTs retains 83–110% of source-network gains, and subsequent programs add capabilities while preserving earlier ones.{% endif %}
+{% if include.lang == "zh" %}**简介**：语言模型编写代码，直接编辑已训练网络以加入新技能，无需梯度训练（组合泛化基准由 0% 提升至 99.8%）；同一段代码可迁移到独立训练的其他网络，保留 83–110% 的增益。{% else %}**TL;DR**: A language model writes code that edits a trained network to add a skill without gradient training (0→99.8% on a compositional benchmark); the code transfers to independently trained networks, keeping 83–110% of the gain.{% endif %}
 
 </div></div>
 
@@ -68,7 +68,7 @@
 
 <span class="venue venue-manuscript">Manuscript</span> 2026 &nbsp;·&nbsp; [Project](https://boom5426.github.io/VCDesign-CED/) &nbsp;·&nbsp; [Manuscript](https://github.com/Boom5426/VCDesign-CED/blob/main/paper/VCDesign.pdf) &nbsp;·&nbsp; [Code](https://github.com/Boom5426/VCDesign-CED) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/VCDesign) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="vcdesign">BibTeX</button>
 
-{% if include.lang == "zh" %}**简介**：在固定预算下，按朝向目标状态的预测迁移对候选干预排序；用独立测得的留出结果给所选集合打分，并把证据迁移到尚无测量响应的候选上。{% else %}**TL;DR**: Ranks candidate interventions toward a target state under a fixed budget, scores the selected set against independently measured held-out outcomes, and transfers evidence to candidates with no measured response.{% endif %}
+{% if include.lang == "zh" %}**简介**：在固定预算下选择要测试的干预，使细胞向目标状态转变；用独立测得的实验结果评估这些选择，包括从未测量过的候选。{% else %}**TL;DR**: Chooses which interventions to test, under a fixed budget, to move cells toward a target state; choices are scored against independently measured outcomes, including for never-measured candidates.{% endif %}
 
 </div></div>
 
@@ -81,7 +81,7 @@
 
 <span class="venue venue-manuscript">Manuscript</span> 2026 &nbsp;·&nbsp; [Project](https://boom5426.github.io/PertResolve/) &nbsp;·&nbsp; [Manuscript](https://github.com/Boom5426/PertResolve/blob/main/manuscript/PertResolve_manuscript.pdf) &nbsp;·&nbsp; [Code](https://github.com/Boom5426/PertResolve) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/PertResolve_Bench) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="pertresolve">BibTeX</button>
 
-{% if include.lang == "zh" %}**简介**：基于 470 个编码变体条件和 31 个公开扰动配置，以独立细胞半样本的可重复性参照分别评估扰动检测、变体识别与留出响应预测，揭示 TP53/KRAS 的测量局限和 JAK1 的模型局限。{% else %}**TL;DR**: Uses split-half reproducibility across 470 coding-variant conditions and 31 public perturbation configurations to separate detection, identification and held-out response prediction, exposing measurement limits in TP53/KRAS and a model gap in JAK1.{% endif %}
+{% if include.lang == "zh" %}**简介**：表明许多细粒度的扰动差异低于实验能够可重复测量的水平，从而区分模型误差与测量局限。{% else %}**TL;DR**: Shows that many fine-grained perturbation differences are below what experiments can reproducibly measure, separating model errors from measurement limits.{% endif %}
 
 </div></div>
 
@@ -94,7 +94,7 @@
 
 <span class="venue venue-manuscript">Under review</span> 2026 &nbsp;·&nbsp; [Project](https://boom5426.github.io/DrugDis/) &nbsp;·&nbsp; [Manuscript](https://github.com/Boom5426/DrugDis/blob/main/manuscript/DrugDis_manuscript.pdf) &nbsp;·&nbsp; [Supplement](https://github.com/Boom5426/DrugDis/blob/main/manuscript/DrugDis_SI.pdf) &nbsp;·&nbsp; [Code](https://github.com/Boom5426/DrugDis) &nbsp;·&nbsp; [Data](https://huggingface.co/datasets/Boom5426/DrugDis) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="drugdis">BibTeX</button>
 
-{% if include.lang == "zh" %}**简介**：把药物响应预测拆成药物通用效应、样本通用效应和药物–样本交互效应三部分，说明整体精度可能掩盖情境特异部分的弱恢复。{% else %}**TL;DR**: Decomposes drug-response prediction into general drug, general sample and drug–sample interaction effects, showing that aggregate accuracy can hide weak recovery of the context-specific part.{% endif %}
+{% if include.lang == "zh" %}**简介**：整体准确率很高的药物响应预测，仍可能无法预测药物效应如何随细胞系变化。{% else %}**TL;DR**: High overall drug-response accuracy can hide poor prediction of how a drug's effect depends on the cell line.{% endif %}
 
 </div></div>
 

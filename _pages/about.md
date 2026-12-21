@@ -14,7 +14,7 @@ redirect_from:
   <div class="hero-kicker">{% include icon.html name="code" %}<span>Research Vision</span><span class="hero-topics">Self-Evolving AI · Model Programming · Closed-Loop Discovery</span></div>
   <div class="hero-title">Self-Evolving AI</div>
   <div class="hero-subtitle">Through Model Programming and Closed-Loop Discovery</div>
-  <p class="hero-copy">I study how AI can learn from acting in the world—and use the resulting evidence to improve its own models. The goal is not just to solve individual tasks, but to turn discoveries into transferable, lasting capabilities that lead to better decisions in subsequent rounds. I develop Model Programming methods for verified internal model updates, with multimodal virtual cells as the first scientific testbed and broader applications in engineering and software systems.</p>
+  <p class="hero-copy">I study self-evolving AI: systems that act, observe what happens, and turn that evidence into lasting, verified improvements of their own models. I develop model programming methods that edit a trained model to add skills that transfer and last, and test them in closed-loop discovery, starting with AI for cell biology.</p>
   <div class="hero-affiliations">
     <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>University of Macau</strong></a> (advisor <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>; co-advisor <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>, Purdue University)</span>
     <span>{% include icon.html name="globe-asia" %}Visiting <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> (host <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>)</span>
@@ -23,7 +23,7 @@ redirect_from:
 
 ## {% include icon.html name="flask" class="h-icon" %}Research {#research}
 
-<p class="research-intro"><strong>Can AI turn active discoveries about the external world into lasting improvements in its own capabilities—and use those improvements to make better decisions next time?</strong> Predicting an outcome, acquiring new evidence, and improving the underlying model are different achievements. My central hypothesis is that evidence-guided, independently verified changes to the model can create skills that persist and transfer, so that discovery and model improvement reinforce one another.</p>
+<p class="research-intro"><strong>Can AI turn active discoveries about the external world into lasting improvements in its own capabilities—and use those improvements to make better decisions next time?</strong> The test is not how many updates a system makes, but whether a discovery helps the model make better decisions on a different problem.</p>
 
 <figure class="research-figure">
   <a href="{{ '/images/research_vision_2026.webp' | relative_url }}" title="View the research framework at full resolution">

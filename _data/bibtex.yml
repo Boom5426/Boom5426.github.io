@@ -61,10 +61,10 @@ drugdis: |-
   }
 
 weightcode: |-
-  @unpublished{li2026weightcode,
+  @article{li2026weightcode,
     title     = {WeightCode: Installing New Capabilities into Neural Networks via Weight-Space Programming},
     author    = {Li, Bo and Cui, Taoyong and Zhang, Bob and Li, Mengran and Zhang, Chengyang and Zhang, Yang and Heng, Pheng Ann and Ouyang, Wanli and Yin, Zhenfei and Wu, Yingcheng and Yang, Ling},
-    note      = {Manuscript under review},
+    journal   = {arXiv preprint arXiv:2611.25476},
     year      = {2026},
-    url       = {https://github.com/Gen-Verse/WeightCode}
+    url       = {https://arxiv.org/abs/2611.25476}
   }
