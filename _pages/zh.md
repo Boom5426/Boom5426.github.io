@@ -25,7 +25,7 @@ author_profile: true
 
 <figure class="research-figure">
   <a href="{{ '/images/research_vision_2026.webp' | relative_url }}" title="查看完整研究框架图">
-    <img src="{{ '/images/research_vision_2026_1200.webp' | relative_url }}" srcset="{{ '/images/research_vision_2026_1200.webp' | relative_url }} 1200w, {{ '/images/research_vision_2026.webp' | relative_url }} 2400w" sizes="(min-width: 64em) 900px, 100vw" width="1200" height="443" loading="eager" decoding="async"
+    <img src="{{ '/images/research_vision_2026_1200.webp' | relative_url }}" srcset="{{ '/images/research_vision_2026_1200.webp' | relative_url }} 1200w, {{ '/images/research_vision_2026.webp' | relative_url }} 2400w" sizes="(min-width: 64em) 900px, 100vw" width="1200" height="405" loading="eager" decoding="async"
          alt="自我进化 AI 研究框架：MODEL 根据当前状态预测候选动作的结果；DISCOVER 作用于外部世界，在目标和约束下通过检索、排序、优化或设计选择干预，在预算内执行并观测结果；EVOLVE 作用于模型本身，从证据中识别能力缺口，由编辑器编写修改权重、模块或路由的模型程序，并检验新能力能否迁移、原有能力是否保留；经过验证的模型 M t+1 进入下一轮。应用：多模态虚拟细胞是第一个科学测试场景（MVCBench、PhenoProfiler、SpaIM；VCDesign、PertResolve、DrugDis），能力测试从小网络扩展到开源大模型（WeightCode、WeightLoop）。">
   </a>
   <figcaption><strong>研究框架：MODEL → DISCOVER → EVOLVE。</strong> 预测候选动作的效果；在预算约束下选择并执行目标导向的干预；把观测到的证据转化为经过验证、可迁移且可保留的模型程序。DISCOVER 改变的是外部系统，EVOLVE 改变的是模型自身。多模态虚拟细胞是第一个科学测试场景，能力测试从小网络扩展到开源大模型。</figcaption>
