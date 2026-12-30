@@ -3,65 +3,47 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-<h1 class="screen-reader-text">Bo Li 李波 — Self-Evolving AI through Model Programming and Closed-Loop Discovery</h1>
-<span class='anchor' id='about-me'></span>
-<div class="hero-block">
-  <div class="hero-kicker">{% include icon.html name="code" %}<span>Research Vision</span><span class="hero-topics">Self-Evolving AI · Model Programming · Closed-Loop Discovery</span></div>
-  <div class="hero-title">Self-Evolving AI</div>
-  <div class="hero-subtitle">Through Model Programming and Closed-Loop Discovery</div>
-  <p class="hero-copy">I study self-evolving AI: systems that act, observe what happens, and turn that evidence into lasting, verified improvements of their own models. I develop model programming methods that edit a trained model to add skills that transfer and last, and test them in closed-loop discovery, starting with AI for cell biology.</p>
-  <div class="hero-affiliations">
-    <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>University of Macau</strong></a> (advisor <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>; co-advisor <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>, Purdue University)</span>
-    <span>{% include icon.html name="globe-asia" %}Visiting <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> (host <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>)</span>
-  </div>
+<span class="anchor" id="about-me"></span>
+<div class="hero-block" id="profile">
+  <h1 class="hero-title">AI for Scientific Discovery</h1>
+  <p class="hero-copy">I build multimodal virtual cells to predict how cells respond to drugs and gene edits. I study how to choose experiments on a limited budget and use weight-space programming to teach models what those experiments reveal.</p>
+  <p class="availability">Expected Ph.D. graduation and availability for full-time roles in June 2027.</p>
+  {% include scholar-stats.html %}
 </div>
 
-## {% include icon.html name="flask" class="h-icon" %}Research {#research}
+## {% include icon.html name="flask" class="h-icon" %}Research & selected papers {#research}
 
-<p class="research-intro"><strong>Can AI turn active discoveries about the external world into lasting improvements in its own capabilities—and use those improvements to make better decisions next time?</strong> The test is not how many updates a system makes, but whether a discovery helps the model make better decisions on a different problem.</p>
-
-<figure class="research-figure">
-  <a href="{{ '/images/research_vision_2026.webp' | relative_url }}" title="View the research framework at full resolution">
-    <img src="{{ '/images/research_vision_2026_1200.webp' | relative_url }}" srcset="{{ '/images/research_vision_2026_1200.webp' | relative_url }} 1200w, {{ '/images/research_vision_2026.webp' | relative_url }} 2400w" sizes="(min-width: 64em) 900px, 100vw" width="1200" height="405" loading="eager" decoding="async"
-         alt="Self-Evolving AI research framework. MODEL predicts the outcome of candidate actions from the current state; DISCOVER, which acts on the world, selects interventions under goals and constraints by retrieval, ranking, optimization or design, executes the top candidates within budget and observes outcomes; EVOLVE, which acts on the model, turns evidence into a capability gap, has an editor write a model program that changes weights, modules or routing, and checks that new skills transfer and old skills are retained. The verified model M t+1 enters the next round. Applications: multimodal virtual cells, predicting cell responses (MVCBench, PhenoProfiler, SpaIM) and choosing experiments (VCDesign, PertResolve, DrugDis), with engineering design and software systems next; capability tests on language and vision models (WeightCode, WeightLoop).">
-  </a>
-  <figcaption><strong>Research framework: MODEL → DISCOVER → EVOLVE.</strong> Predict what candidate actions will do; select and execute goal-directed interventions under a budget; turn the observed evidence into verified model programs that must transfer and persist. DISCOVER changes the external system, EVOLVE changes the model itself. Applications include multimodal virtual cells, with capability tests on language and vision models.</figcaption>
-</figure>
-
+{% include publications.md %}
 
 ## {% include icon.html name="bullhorn" class="h-icon" %}News {#news}
 
 {% include news.html %}
 
-## {% include icon.html name="file-alt" class="h-icon" %}Selected Publications {#publications}
-
-{% include publications.md %}
-
-## {% include icon.html name="code" class="h-icon" %}Software & Resources {#software}
+## {% include icon.html name="code" class="h-icon" %}Open source {#software}
 
 {% include software.md %}
 
-## {% include icon.html name="graduation-cap" class="h-icon" %}Education {#education}
-- *2026.06 – 2027.06*: **National University of Singapore**
+## {% include icon.html name="hands-helping" class="h-icon" %}Academic service & mentoring {#service}
 
-  *- Visiting Ph.D. Student. Host: [Prof. Yang Zhang](https://www.comp.nus.edu.sg/cs/people/zhangy/)*
+- **Lead organizer** of [Living World Models](https://boom5426.github.io/livingwm/), a CVPR 2027 workshop scheduled for June 2027.
+- **Invited talk** on PhenoProfiler for Prof. Guangyu Wang’s group at Weill Cornell Medicine and Houston Methodist, February 2025.
+- **Mentoring** · I co-mentored four master’s students at Beijing University of Technology. They published six first-author papers, including work in *New Phytologist*, IEEE JBHI and ACM TOMM.
+- **Reviewer** for CVPR, ICLR, *Science Advances*, IEEE TPAMI, TIP, TNNLS, *Medical Image Analysis*, *Bioinformatics* and *Briefings in Bioinformatics*, among others.
 
-- *2024.08 – Present (expected 2027.06)*: **University of Macau**
-
-  *- Ph.D. in Computer Science, Department of Artificial Intelligence, Full Scholarship. Advisor: [Prof. Bob Zhang](https://fic.um.edu.mo/zh-hant/people/bobzhang/); Co-advisor: [Prof. Qianqian Song](https://polytechnic.purdue.edu/profile/song1081), Purdue University*
-
-- *2021.09 – 2024.07*: **Beijing University of Technology**
-
-  *- M.Eng. in Electronic Information. Advisors: [Prof. Yong Zhang](https://znxy.bjut.edu.cn/info/1599/1256.htm), [Prof. Baocai Yin](https://www.bjut.edu.cn/info/1059/1568.htm)*
-
-- *2017.09 – 2021.07*: **Beijing Information Science & Technology University**
-
-  *- B.Eng. in Robotics Engineering. Advisor: [Prof. Hongbo Huang](https://jsjxy.bistu.edu.cn/docs/2025-02/8d1313acd5814afd9f5d15f4b7b9403a.pdf)*
+## {% include icon.html name="graduation-cap" class="h-icon" %}Education & visits {#education}
+- *2024.08 – Present (expected 2027.06)*: **University of Macau**<br>
+  *Ph.D. candidate in Computer Science, full scholarship. Advisor: [Prof. Bob Zhang](https://fic.um.edu.mo/zh-hant/people/bobzhang/); Co-advisor: [Prof. Qianqian Song](https://polytechnic.purdue.edu/profile/song1081), Purdue University*
+- *2026.06 – 2027.06*: **National University of Singapore**<br>
+  *Visiting Ph.D. Student, School of Computing. Host: [Prof. Yang Zhang](https://www.comp.nus.edu.sg/cs/people/zhangy/)*
+- *2021.09 – 2024.07*: **Beijing University of Technology**<br>
+  *M.Eng. in Electronic Information. Advisors: [Prof. Yong Zhang](https://znxy.bjut.edu.cn/info/1599/1256.htm), [Prof. Baocai Yin](https://www.bjut.edu.cn/info/1059/1568.htm)*
+- *2017.09 – 2021.07*: **Beijing Information Science & Technology University**<br>
+  *B.Eng. in Robotics Engineering. Advisor: [Prof. Hongbo Huang](https://jsjxy.bistu.edu.cn/docs/2025-02/8d1313acd5814afd9f5d15f4b7b9403a.pdf)*
 
 ## {% include icon.html name="award" class="h-icon" %}Selected Honors & Awards {#honors}
 - *2024*: Ph.D. Full Scholarship, University of Macau
@@ -73,13 +55,7 @@ redirect_from:
 - *2021*: First Prize, Science & Technology Innovation Scholarship, Beijing Information Science & Technology University
 
 ## {% include icon.html name="lightbulb" class="h-icon" %}Patents {#patents}
-Co-inventor of two granted Chinese invention patents on cell localization: [**CN115457547B**](https://patents.google.com/patent/CN115457547B/en) (2026) and [**CN115810046B**](https://patents.google.com/patent/CN115810046B/en) (2026).
-
-## {% include icon.html name="hands-helping" class="h-icon" %}Academic Service {#service}
-
-**Journal reviewer**: *Science Advances*, **IEEE TPAMI**, IEEE TIP, IEEE TNNLS, Medical Image Analysis, Bioinformatics, Briefings in Bioinformatics, Pattern Recognition, BMC Biology, Engineering Applications of Artificial Intelligence, and Expert Systems with Applications.
-
-**Collaborations**: Purdue University, Cornell University, University of Florida, National University of Singapore, Sun Yat-sen University, Sichuan University, Beijing University of Technology, and Macao Polytechnic University.
+Second-listed inventor on two granted Chinese invention patents on cell localization: [**CN115457547B**](https://patents.google.com/patent/CN115457547B/en) (2026) and [**CN115810046B**](https://patents.google.com/patent/CN115810046B/en) (2026).
 
 <div class="logo-row">
   <img src="{{ '/images/Bistu-logo.png' | relative_url }}" alt="Beijing Information Science &amp; Technology University" width="121" height="120" loading="lazy" decoding="async">
@@ -90,7 +66,7 @@ Co-inventor of two granted Chinese invention patents on cell localization: [**CN
 </div>
 
 <footer class="site-footer">
-  <p>&copy; 2026 Bo Li. All rights reserved.</p>
+  <p>&copy; 2026 Li Bo. All rights reserved.</p>
   <p>
     Template adapted from
     <a href="https://github.com/RayeRen/acad-homepage.github.io"

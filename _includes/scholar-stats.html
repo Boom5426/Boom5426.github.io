@@ -1,8 +1,22 @@
-{%- assign gs = site.data.scholar_stats -%}
-{%- if gs and gs.citations -%}
-{%- if page.lang == "zh" -%}
-<a class="hero-metric" href="{{ gs.profile_url }}" title="谷歌学术，数据截至 {{ gs.updated_at }}">引用 <strong>{{ gs.citations }}</strong> 次 · h-index <strong>{{ gs.h_index }}</strong> <span class="hero-metric-src">谷歌学术 ↗</span></a>
-{%- else -%}
-<a class="hero-metric" href="{{ gs.profile_url }}" title="Google Scholar, as of {{ gs.updated_at | date: '%b %-d, %Y' }}"><strong>{{ gs.citations }}</strong> citations · h-index <strong>{{ gs.h_index }}</strong> <span class="hero-metric-src">Google Scholar ↗</span></a>
-{%- endif -%}
-{%- endif -%}
+{% assign gs = site.data.scholar_stats %}
+<div class="hero-actions">
+  {% if page.lang == "zh" %}
+  <a class="link-btn" href="{{ '/files/CV_Li_Bo_zh.pdf' | relative_url }}" hreflang="zh-CN">中文简历</a>
+  <a class="link-btn ghost" href="{{ '/files/CV_Bo_Li.pdf' | relative_url }}" hreflang="en">English CV</a>
+  {% else %}
+  <a class="link-btn" href="{{ '/files/CV_Bo_Li.pdf' | relative_url }}" hreflang="en">English CV</a>
+  <a class="link-btn ghost" href="{{ '/files/CV_Li_Bo_zh.pdf' | relative_url }}" hreflang="zh-CN">中文简历</a>
+  {% endif %}
+  <a href="{{ gs.profile_url }}">Google Scholar</a>
+  <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+  <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+</div>
+<div class="hero-evidence">
+  {% if page.lang == "zh" %}
+  <span><strong>10</strong> 篇一作期刊论文（含共一排一），其中 <strong>3</strong> 篇发表于 <em>Nature Communications</em></span>
+  <span>{{ gs.citations }} 次引用 · h 指数 {{ gs.h_index }} · 参与项目累计 1,600+ GitHub Stars · {{ gs.updated_at | date: "%Y 年 %m 月" }}</span>
+  {% else %}
+  <span><strong>10</strong> first-author journal papers (including shared first authorship), <strong>3</strong> in <em>Nature Communications</em></span>
+  <span>{{ gs.citations }} citations · h-index {{ gs.h_index }} · 1,600+ GitHub stars across projects · {{ gs.updated_at | date: "%b %Y" }}</span>
+  {% endif %}
+</div>

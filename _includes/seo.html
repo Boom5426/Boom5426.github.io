@@ -1,4 +1,6 @@
 <!-- begin SEO -->
+<meta name="author" content="Li Bo">
+<meta name="last-modified-by" content="Li Bo">
 {% if site.url %}
   {% assign seo_url = site.url %}
 {% endif %}
@@ -99,12 +101,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Bo Li",
-  "alternateName": "李波",
+  "name": "Li Bo",
+  "alternateName": ["李波", "Bo Li"],
   {% if seo_url %}"url": "{{ seo_url }}",{% endif %}
   {% if seo_image_url %}"image": "{{ seo_image_url }}",{% endif %}
   {% if seo_description %}"description": "{{ seo_description }}",{% endif %}
-  "jobTitle": "Ph.D. Student in Computer Science",
+  "jobTitle": "Ph.D. Candidate in Computer Science",
   "affiliation": [
     { "@type": "CollegeOrUniversity", "name": "University of Macau", "url": "https://www.um.edu.mo/" },
     { "@type": "CollegeOrUniversity", "name": "National University of Singapore", "url": "https://www.comp.nus.edu.sg/" }
@@ -118,7 +120,8 @@
     "Phenotypic drug discovery",
     "Spatial transcriptomics",
     "Multimodal representation learning",
-    "Multi-agent systems"
+    "Experimental design",
+    "Weight-space programming"
   ],
   "sameAs": [
     {% if site.author.googlescholar %}"{{ site.author.googlescholar }}",{% endif %}

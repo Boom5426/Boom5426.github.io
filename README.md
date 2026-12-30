@@ -1,4 +1,4 @@
-# 李波 Bo Li: [Academic Homepage](https://boom5426.github.io/)
+# Li Bo 李波 · [Academic Homepage](https://boom5426.github.io/)
 
 Source for <https://boom5426.github.io>. Built with Jekyll and served by GitHub Pages.
 
@@ -8,9 +8,9 @@ The site has an English page and a Chinese page that share their data-heavy sect
 
 | File | What it controls |
 | :--- | :--- |
-| [`_pages/about.md`](_pages/about.md) | English page (`/`): hero, research figure and the five research strands (a)–(e), education, honors, patents, service |
+| [`_pages/about.md`](_pages/about.md) | English page (`/`): intro, education, honors, patents and service |
 | [`_pages/zh.md`](_pages/zh.md) | Chinese page (`/zh/`): the same sections, translated |
-| [`_data/news.yml`](_data/news.yml) | News for both pages: one entry per item with `en` and `zh` text; `earlier: true` folds it |
+| [`_data/news.yml`](_data/news.yml) | News for both pages: the first four bilingual entries are visible, older ones are folded |
 | [`_includes/publications.md`](_includes/publications.md) | Selected publications for both pages (Chinese labels and summaries via `lang="zh"`) |
 | [`_includes/software.md`](_includes/software.md) | Software table for both pages |
 | [`_data/bibtex.yml`](_data/bibtex.yml) | BibTeX behind each paper's copy button, keyed by the button's `data-key` |
@@ -20,13 +20,13 @@ Other things worth knowing:
 
 - [`_data/navigation.yml`](_data/navigation.yml): the top nav (`main` for English, `main_zh` for Chinese).
   Section headings set their anchor explicitly, e.g. `## ...News {#news}`, so renaming a heading
-  does not break the nav. Each page keeps one `<h1>`, the visually hidden name at the top.
+  does not break the nav. Each page keeps one `<h1>`, the visible research heading.
 - Icons are inline SVG: `{% include icon.html name="envelope" %}` reads
   [`_data/icons.yml`](_data/icons.yml) (Font Awesome Free 5 paths). No icon font is loaded; to add an
   icon, copy its `viewBox` and path from the Font Awesome SVG named in that file's header.
 - [`assets/js/site.js`](assets/js/site.js): all page behaviour, no jQuery (overflow nav menu, image
   lightbox, new-tab external links, collapsible author lists on phones, BibTeX copy).
-- [`files/CV_Bo_Li.pdf`](files/): the CV served at `/files/CV_Bo_Li.pdf`. Replace the file to update it.
+- [`files/CV_Bo_Li.pdf`](files/): English CV. [Chinese CV](files/CV_Li_Bo_zh.pdf) is served separately. Update both PDFs together with the figures in `_includes/scholar-stats.html` and the data snapshots.
 - [`images/`](images/): teaser images for the publication entries.
 - [`assets/css/homepage.css`](assets/css/homepage.css): hero, publication cards, icons, lightbox,
   and their dark and mobile styles. Loaded after `main.css`, so it overrides it.
@@ -50,7 +50,7 @@ For local builds, `bash scripts/build_site.sh` refreshes the counts and runs Jek
 to the previous snapshot if the network is unavailable.
 
 ## Google Scholar citation count
-The homepage no longer displays these numbers; the citation count and h-index are kept in a committed snapshot,
+The introductory section reads the citation count and h-index from a committed snapshot,
 [`_data/scholar_stats.json`](_data/scholar_stats.json), with a link to the profile. Google Scholar
 blocks requests from GitHub Actions runners, so refresh it from your own machine before publishing:
 
@@ -61,32 +61,11 @@ python3 scripts/refresh_scholar_stats.py
 A failed or blocked request leaves the previous snapshot intact. `bash scripts/build_site.sh`
 runs this refresh too. The profile id is set at the top of the script.
 
-## Images
+## Research and publications
 
-The VCDesign, PertResolve, and DrugDis cards use 800 px WebP thumbnails in
-`images/publications/`; clicking a figure opens its full-size source. All seven cards keep the
-figure's aspect ratio within a consistent frame and declare intrinsic image dimensions.
-
-Teaser images are served at 800 px wide, which is twice the 400 px the layout uses, as WebP with a
-PNG fallback:
-
-```html
-<picture><source srcset="/images/X.webp" type="image/webp"><img src="/images/X.png" width="800" height="..."></picture>
-```
-
-Institution logos are 120 px tall, twice their 60 px display height. Keep the `width` and `height`
-attributes in sync with the files: the browser uses them to reserve space before the image loads.
-To add a new teaser, resize to 800 px wide, flatten onto white (a transparent background disappears
-in dark mode), and export both formats.
-
-## Research figure
-
-`images/research_vision_2026.webp` (2400 px) and `research_vision_2026_1200.webp` are exported from the CV figure,
-so the homepage and the CV show the same picture; do not edit them by hand. The source is `make_research_vision.py`
-in the CV project (outside this repository), drawn as SVG and rendered at 3x; Pillow then writes the WebP files.
-
-When the image heights change, update the `width`/`height` attributes of the figure in `_pages/about.md`
-and `_pages/zh.md`.
+The shared publications include shows three research questions and links to related work.
+The expandable bibliography contains all eight selected works. Keep the paper links,
+author lists, publication status and BibTeX entries in sync across both languages.
 
 ## Dark mode
 

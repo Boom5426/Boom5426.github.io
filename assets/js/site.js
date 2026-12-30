@@ -44,7 +44,7 @@
       button.setAttribute('aria-expanded', String(open));
     });
     document.addEventListener('click', function (event) {
-      if (!nav.contains(event.target) && !hidden.classList.contains('hidden')) {
+      if ((!nav.contains(event.target) || event.target.closest("a")) && !hidden.classList.contains('hidden')) {
         hidden.classList.add('hidden');
         button.classList.remove('close');
         button.setAttribute('aria-expanded', 'false');
@@ -131,6 +131,8 @@
   };
   if (narrow.addEventListener) { narrow.addEventListener('change', applyClamp); }
   applyClamp();
+  var papers = document.querySelector(".reference-list");
+  if (papers) { papers.addEventListener("toggle", function () { if (papers.open) { applyClamp(); } }); }
 
   // --- BibTeX: copy the entry from _data/bibtex.yml; show it if the clipboard is unavailable.
   var bibData = document.getElementById('bibtex-data');

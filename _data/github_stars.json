@@ -1,36 +1,24 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-30",
   "repositories": {
-    "Gen-Verse/WeightCode": {
-      "stars": 72,
-      "url": "https://github.com/Gen-Verse/Weight-Intelligence"
-    },
-    "QSong-github/MVCBench": {
-      "stars": 10,
-      "url": "https://github.com/QSong-github/MVCBench"
-    },
-    "QSong-github/PhenoProfiler": {
-      "stars": 11,
-      "url": "https://github.com/QSong-github/PhenoProfiler"
-    },
-    "Boom5426/VCDesign": {
-      "stars": 6,
-      "url": "https://github.com/Boom5426/VCDesign"
-    },
     "Boom5426/Nature-Paper-Skills": {
-      "stars": 739,
+      "stars": 753,
       "url": "https://github.com/Boom5426/Nature-Paper-Skills"
+    },
+    "Boom5426/Awesome-Virtual-Cell": {
+      "stars": 350,
+      "url": "https://github.com/Boom5426/Awesome-Virtual-Cell"
     },
     "QSong-github/DrugClaw": {
       "stars": 122,
       "url": "https://github.com/QSong-github/DrugClaw"
     },
-    "Boom5426/Awesome-Virtual-Cell": {
-      "stars": 348,
-      "url": "https://github.com/Boom5426/Awesome-Virtual-Cell"
+    "Gen-Verse/WeightCode": {
+      "stars": 75,
+      "url": "https://github.com/Gen-Verse/Weight-Intelligence"
     },
     "Boom5426/Awesome-Weight-Space-Programming": {
-      "stars": 41,
+      "stars": 55,
       "url": "https://github.com/Boom5426/Awesome-Weight-Space-Programming"
     }
   }

@@ -1,69 +1,51 @@
 ---
 permalink: /zh/
 lang: zh
-title: "中文主页"
-description: "李波，澳门大学计算机科学博士生、新加坡国立大学访问博士生。研究通过模型编程与闭环科学发现实现自我进化人工智能，以多模态虚拟细胞为当前主要应用。"
+title: "科学智能与闭环实验决策"
+description: "李波，澳门大学计算机科学博士候选人、新加坡国立大学访问博士生。研究多模态虚拟细胞、有限预算实验决策与模型权重空间编程。"
 author_profile: true
 ---
 
-<h1 class="screen-reader-text">李波 Bo Li — 通过模型编程与闭环科学发现实现自我进化人工智能</h1>
-<span class='anchor' id='about-me'></span>
-<div class="hero-block">
-  <div class="hero-kicker">{% include icon.html name="code" %}<span>研究愿景</span><span class="hero-topics">自我进化 AI · 模型编程 · 闭环科学发现</span></div>
-  <div class="hero-title">自我进化人工智能</div>
-  <div class="hero-subtitle">通过模型编程与闭环科学发现实现持续能力提升</div>
-  <p class="hero-copy">我研究自我进化 AI：让 AI 系统行动、观察结果，并把这些证据转化为对自身模型持久且经过验证的改进。我开发模型编程方法，直接编辑已训练模型以加入可迁移、可保留的新技能，并在闭环科学发现中检验它们，首先应用于细胞生物学。</p>
-  <div class="hero-affiliations">
-    <span>{% include icon.html name="university" %}<a href="https://www.um.edu.mo/"><strong>澳门大学</strong></a>（导师 <a href="https://fic.um.edu.mo/zh-hant/people/bobzhang/">Bob Zhang</a>；联合导师 <a href="https://polytechnic.purdue.edu/profile/song1081">Qianqian Song</a>，普渡大学）</span>
-    <span>{% include icon.html name="globe-asia" %}访问 <a href="https://www.nus.edu.sg/"><strong>新加坡国立大学</strong></a>（合作导师 <a href="https://www.comp.nus.edu.sg/cs/people/zhangy/">Yang Zhang</a>）</span>
-  </div>
+<span class="anchor" id="about-me"></span>
+<div class="hero-block" id="profile">
+  <h1 class="hero-title">面向科学发现的人工智能</h1>
+  <p class="hero-copy">我用显微图像和组学数据构建多模态虚拟细胞，预测药物和基因干预的效果。我关注如何在有限预算下选出最值得做的实验，以及如何通过权重空间编程让模型从实验反馈中学习。</p>
+  <p class="availability">预计 2027 年 6 月博士毕业，届时可全职到岗。</p>
+  {% include scholar-stats.html %}
 </div>
 
-## {% include icon.html name="flask" class="h-icon" %}研究方向 {#research}
+## {% include icon.html name="flask" class="h-icon" %}研究与代表作 {#research}
 
-<p class="research-intro"><strong>AI 能否将对外部世界的主动发现，转化为自身持久的能力提升，并在下一轮做出更好的决策？</strong> 关键不在于系统做了多少次更新，而在于一次发现能否帮助模型在另一个问题上做出更好的判断。</p>
-
-<figure class="research-figure">
-  <a href="{{ '/images/research_vision_2026.webp' | relative_url }}" title="查看完整研究框架图">
-    <img src="{{ '/images/research_vision_2026_1200.webp' | relative_url }}" srcset="{{ '/images/research_vision_2026_1200.webp' | relative_url }} 1200w, {{ '/images/research_vision_2026.webp' | relative_url }} 2400w" sizes="(min-width: 64em) 900px, 100vw" width="1200" height="405" loading="eager" decoding="async"
-         alt="自我进化 AI 研究框架：MODEL 根据当前状态预测候选动作的结果；DISCOVER 作用于外部世界，在目标和约束下通过检索、排序、优化或设计选择干预，在预算内执行并观测结果；EVOLVE 作用于模型本身，从证据中识别能力缺口，由编辑器编写修改权重、模块或路由的模型程序，并检验新能力能否迁移、原有能力是否保留；经过验证的模型 M t+1 进入下一轮。应用：应用：多模态虚拟细胞，包括预测细胞响应（MVCBench、PhenoProfiler、SpaIM）和选择实验（VCDesign、PertResolve、DrugDis），下一步扩展到工程设计与软件系统；并在语言和视觉模型上做能力测试（WeightCode、WeightLoop）。">
-  </a>
-  <figcaption><strong>研究框架：MODEL → DISCOVER → EVOLVE。</strong> 预测候选动作的效果；在预算约束下选择并执行目标导向的干预；把观测到的证据转化为经过验证、可迁移且可保留的模型程序。DISCOVER 改变的是外部系统，EVOLVE 改变的是模型自身。应用包括多模态虚拟细胞，并在语言和视觉模型上做能力测试。</figcaption>
-</figure>
-
+{% include publications.md lang="zh" %}
 
 ## {% include icon.html name="bullhorn" class="h-icon" %}近期动态 {#news}
 
 {% include news.html lang="zh" %}
 
-## {% include icon.html name="file-alt" class="h-icon" %}代表性论文 {#publications}
-
-{% include publications.md lang="zh" %}
-
-## {% include icon.html name="code" class="h-icon" %}软件与资源 {#software}
+## {% include icon.html name="code" class="h-icon" %}开源项目 {#software}
 
 {% include software.md lang="zh" %}
 
-## {% include icon.html name="graduation-cap" class="h-icon" %}教育经历 {#education}
-- *2026.06 – 2027.06*：**新加坡国立大学**
+## {% include icon.html name="hands-helping" class="h-icon" %}学术服务与学生指导 {#service}
 
-  *- 访问博士生，合作导师：[Prof. Yang Zhang](https://www.comp.nus.edu.sg/cs/people/zhangy/)*
+- **学术组织** · 牵头组织 [CVPR 2027 Living World Models](https://boom5426.github.io/livingwm/) 研讨会，计划于 2027 年 6 月举行。
+- **特邀报告** · 2025 年 2 月，受邀在康奈尔大学威尔医学院与休斯顿卫理公会医院 Guangyu Wang 教授课题组介绍 PhenoProfiler。
+- **学生指导** · 协助指导北京工业大学 4 名硕士生，学生以第一作者发表 6 篇论文，涉及 *New Phytologist*、IEEE JBHI 和 ACM TOMM 等期刊。
+- **审稿** · CVPR、ICLR、*Science Advances*、IEEE TPAMI、TIP、TNNLS、*Medical Image Analysis*、*Bioinformatics*、*Briefings in Bioinformatics* 等。
 
-- *2024.08 – 至今（预计 2027.06 毕业）*：**澳门大学**
-
-  *- 计算机科学博士（人工智能系），全额奖学金。导师：[Prof. Bob Zhang](https://fic.um.edu.mo/zh-hant/people/bobzhang/)；联合导师：[Prof. Qianqian Song](https://polytechnic.purdue.edu/profile/song1081)（普渡大学）*
-
-- *2021.09 – 2024.07*：**北京工业大学**
-
-  *- 电子信息硕士。导师：[Prof. Yong Zhang](https://znxy.bjut.edu.cn/info/1599/1256.htm)、[Prof. Baocai Yin](https://www.bjut.edu.cn/info/1059/1568.htm)*
-
-- *2017.09 – 2021.07*：**北京信息科技大学**
-
-  *- 机器人工程学士。导师：[Prof. Hongbo Huang](https://jsjxy.bistu.edu.cn/docs/2025-02/8d1313acd5814afd9f5d15f4b7b9403a.pdf)*
+## {% include icon.html name="graduation-cap" class="h-icon" %}教育与访问经历 {#education}
+- *2024.08 – 至今（预计 2027.06 毕业）*：**澳门大学**<br>
+  *计算机科学博士候选人，全额奖学金。导师：[张一博](https://fic.um.edu.mo/zh-hant/people/bobzhang/)；联合导师：[宋乾乾](https://polytechnic.purdue.edu/profile/song1081)（普渡大学）*
+- *2026.06 – 2027.06*：**新加坡国立大学**<br>
+  *计算机学院访问博士生，合作导师：[张阳](https://www.comp.nus.edu.sg/cs/people/zhangy/)*
+- *2021.09 – 2024.07*：**北京工业大学**<br>
+  *电子信息硕士。导师：[张勇](https://znxy.bjut.edu.cn/info/1599/1256.htm)、[尹宝才](https://www.bjut.edu.cn/info/1059/1568.htm)*
+- *2017.09 – 2021.07*：**北京信息科技大学**<br>
+  *机器人工程学士。导师：[黄宏博](https://jsjxy.bistu.edu.cn/docs/2025-02/8d1313acd5814afd9f5d15f4b7b9403a.pdf)*
 
 ## {% include icon.html name="award" class="h-icon" %}荣誉奖励 {#honors}
 - *2024*：澳门大学博士全额奖学金
-- *2024.07*：北京工业大学 Top 100 毕业生（前 100 / 6331）
+- *2024.07*：北京工业大学 百佳毕业生（前 100 / 6331）
 - *2024.07 & 2021.07*：北京市优秀毕业生
 - *2023.10*：小米奖学金
 - *2022.10*：国家奖学金（教育部）
@@ -71,13 +53,7 @@ author_profile: true
 - *2021*：北京信息科技大学科技创新奖学金一等奖
 
 ## {% include icon.html name="lightbulb" class="h-icon" %}专利 {#patents}
-两项已授权中国发明专利的共同发明人，内容涉及细胞定位：[**CN115457547B**](https://patents.google.com/patent/CN115457547B/en)（2026）、[**CN115810046B**](https://patents.google.com/patent/CN115810046B/en)（2026）。
-
-## {% include icon.html name="hands-helping" class="h-icon" %}学术服务 {#service}
-
-**期刊审稿人**：*Science Advances*、**IEEE TPAMI**、IEEE TIP、IEEE TNNLS、Medical Image Analysis、Bioinformatics、Briefings in Bioinformatics、Pattern Recognition、BMC Biology、Engineering Applications of Artificial Intelligence、Expert Systems with Applications。
-
-**合作单位**：普渡大学、康奈尔大学、佛罗里达大学、新加坡国立大学、中山大学、四川大学、北京工业大学、澳门理工大学。
+以第二发明人身份获得两项细胞定位方向的中国发明专利，[**CN115457547B**](https://patents.google.com/patent/CN115457547B/en)（2026）、[**CN115810046B**](https://patents.google.com/patent/CN115810046B/en)（2026）。
 
 <div class="logo-row">
   <img src="{{ '/images/Bistu-logo.png' | relative_url }}" alt="北京信息科技大学" width="121" height="120" loading="lazy" decoding="async">
@@ -88,7 +64,7 @@ author_profile: true
 </div>
 
 <footer class="site-footer">
-  <p>&copy; 2026 李波 Bo Li. 保留所有权利。</p>
+  <p>&copy; 2026 李波 Li Bo. 保留所有权利。</p>
   <p>
     模板改编自
     <a href="https://github.com/RayeRen/acad-homepage.github.io"

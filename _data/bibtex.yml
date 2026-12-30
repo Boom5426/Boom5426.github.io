@@ -37,16 +37,16 @@ vcdesign: |-
   @unpublished{li2026vcdesign,
     title     = {VCDesign: Finite-Budget Intervention Design for Virtual Cells},
     author    = {Li, Bo and Wang, Lin and Zhang, Bob and Li, Mengran and Tang, Zhenchao and Zhang, Chengyang and Sun, Minghao and Liu, Chengliang and Liu, Zhiyuan and Zhang, Yang},
-    note      = {Manuscript},
+    note      = {Under review},
     year      = {2026},
     url       = {https://boom5426.github.io/VCDesign-CED/}
   }
 
 pertresolve: |-
   @unpublished{li2026pertresolve,
-    title     = {Distinguishing measurement and model limitations in perturbation prediction},
+    title     = {Measurement resolution constrains fine-grained perturbation prediction},
     author    = {Li, Bo and Zhang, Chengyang and Li, Mengran and Zhang, Bob and Wang, Lin and Tang, Zhenchao and Liu, Jun and Liu, Chengliang and Wei, Chen and Yi, Yuhao and Lv, Jiancheng and Zhang, Yang},
-    note      = {Manuscript},
+    note      = {Under review},
     year      = {2026},
     url       = {https://boom5426.github.io/PertResolve/}
   }
@@ -55,7 +55,7 @@ drugdis: |-
   @unpublished{li2026drugdis,
     title     = {DrugDis: Disentangling general and context-specific effects in drug-response prediction},
     author    = {Li, Bo and Liu, Chengliang and Peng, Yuzhong and Zhang, Bob and Wang, Qing and Zeng, Pinxian and Li, Mengran and Huang, Shenghui and Deng, Chuxia and Zhang, Yang},
-    note      = {Manuscript},
+    note      = {Under review},
     year      = {2026},
     url       = {https://boom5426.github.io/DrugDis/}
   }
@@ -67,4 +67,16 @@ weightcode: |-
     journal   = {arXiv preprint arXiv:2611.25476},
     year      = {2026},
     url       = {https://arxiv.org/abs/2611.25476}
+  }
+
+hggep: |-
+  @article{li2024hggep,
+    title     = {Gene expression prediction from histology images via hypergraph neural networks},
+    author    = {Li, Bo and Zhang, Yong and Wang, Qing and Zhang, Chengyang and Li, Mengran and Wang, Guangyu and Song, Qianqian},
+    journal   = {Briefings in Bioinformatics},
+    volume    = {25},
+    number    = {6},
+    pages     = {bbae500},
+    year      = {2024},
+    doi       = {10.1093/bib/bbae500}
   }

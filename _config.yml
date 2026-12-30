@@ -6,9 +6,9 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Bo Li 李波"
-tagline                  : "Self-Evolving AI through Model Programming and Closed-Loop Discovery"
-description              : "Bo Li, University of Macau Ph.D. candidate and NUS visiting researcher. Studying evidence-guided Self-Evolving AI, Model Programming, durable model capabilities, and closed-loop scientific discovery; applications include multimodal virtual cells."
+title                    : "Li Bo 李波"
+tagline                  : "AI for Scientific Discovery"
+description              : "Li Bo (李波), Ph.D. candidate at the University of Macau and visiting Ph.D. student at NUS. Multimodal virtual cells, experimental design and weight-space programming."
 url                      : "https://boom5426.github.io"
 baseurl                  : ""
 repository               : "Boom5426/Boom5426.github.io"
@@ -16,8 +16,7 @@ repository               : "Boom5426/Boom5426.github.io"
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
 
-# Social preview card used for og:image (1200x630, generated for this site).
-og_image                 : "images/og-card.png"
+# Use the profile photograph for social previews.
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
@@ -26,10 +25,10 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Bo Li 李波"
+  name             : "Li Bo 李波"
   avatar           : "images/CV_me.jpg"
-  bio              : "Ph.D. Candidate · UM<br>Visiting Ph.D. · NUS<br>Self-Evolving AI"
-  bio_zh           : "澳门大学博士生<br>NUS 访问博士生<br>自我进化 AI"
+  bio              : "Ph.D. Candidate, University of Macau<br>Visiting Ph.D. Student, National University of Singapore"
+  bio_zh           : "澳门大学博士候选人<br>新加坡国立大学访问博士生"
   location         : "Singapore / Macau"
   location_zh      : "新加坡 / 澳门"
   employer         :

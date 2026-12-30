@@ -1,51 +1,26 @@
-# main links (same order as the sections on the page)
 main:
   - title: "Research"
     url: "/#research"
-
   - title: "News"
     url: "/#news"
-
-  - title: "Publications"
-    url: "/#publications"
-
-  - title: "Software"
+  - title: "Open source"
     url: "/#software"
-
-  - title: "Education"
-    url: "/#education"
-
-  - title: "Honors"
-    url: "/#honors"
-
   - title: "Service"
     url: "/#service"
-
+  - title: "Education"
+    url: "/#education"
   - title: "CV"
     url: "/files/CV_Bo_Li.pdf"
-
-# Chinese page (/zh/), same sections
 main_zh:
-  - title: "研究"
+  - title: "研究与论文"
     url: "/zh/#research"
-
   - title: "动态"
     url: "/zh/#news"
-
-  - title: "论文"
-    url: "/zh/#publications"
-
-  - title: "软件"
+  - title: "开源"
     url: "/zh/#software"
-
+  - title: "学术服务"
+    url: "/zh/#service"
   - title: "教育"
     url: "/zh/#education"
-
-  - title: "荣誉"
-    url: "/zh/#honors"
-
-  - title: "服务"
-    url: "/zh/#service"
-
-  - title: "简历"
-    url: "/files/CV_Bo_Li.pdf"
+  - title: "中文简历"
+    url: "/files/CV_Li_Bo_zh.pdf"
