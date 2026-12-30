@@ -1,4 +1,16 @@
 {% assign zh = false %}{% if include.lang == "zh" %}{% assign zh = true %}{% endif %}
+{% assign fig_lang = include.lang | default: "en" %}
+{% assign fig_base = "/images/cv-research-" | append: fig_lang %}
+<figure class="research-figure">
+  <a class="framework-link" href="{{ fig_base | append: '-2400.webp' | relative_url }}" target="_blank" rel="noopener">
+    <img width="1200" height="405" src="{{ fig_base | append: '-1200.webp' | relative_url }}"
+         srcset="{{ fig_base | append: '-1200.webp' | relative_url }} 1200w, {{ fig_base | append: '-2400.webp' | relative_url }} 2400w"
+         sizes="(min-width: 75em) 985px, (min-width: 64em) 76vw, 100vw"
+         alt="{% if zh %}研究框架图。多模态虚拟细胞预测干预效果，在有限预算下选择实验，再用实验反馈更新模型权重，验证能力迁移与保留后进入下一轮。{% else %}Research framework. Multimodal virtual cells predict responses, guiding experiment selection under a budget. Feedback informs weight edits, with tests of transfer and retention before the next round.{% endif %}">
+    <span>{% if zh %}放大查看{% else %}Enlarge{% endif %} ↗</span>
+  </a>
+</figure>
+
 <div class="research-list" id="publications">
   <section class="study" id="mvcbench">
     <div class="study-name"><a href="https://www.nature.com/articles/s41467-026-80303-3">MVCBench</a><span>Nature Communications · 2026</span></div>
@@ -44,7 +56,7 @@
 <p class="next-step">{% if zh %}在 WeightLoop 和 HypoLoop 中，我参与设计了利用实验反馈更新权重的方法和决策评估指标。现有结果来自公开实测数据的离线回放。下一步，我计划开发开源模型编辑器，将方法扩展到更大的科学基础模型，并通过前瞻性湿实验检验模型的推荐。{% else %}In WeightLoop and HypoLoop, I helped design how models update their weights from feedback and how we evaluate their decisions. So far, we have replayed existing measurements offline. I plan to build open-source editors for larger scientific models and test their recommendations in prospective lab experiments.{% endif %}</p>
 
 <details class="reference-list" markdown="1">
-<summary>{% if zh %}论文详情、作者与引用格式{% else %}Paper details, authors &amp; BibTeX{% endif %}</summary>
+<summary>{% if zh %}展开论文列表与 BibTeX（含 PR、EAAI）{% else %}Publication list &amp; BibTeX (including PR and EAAI){% endif %}</summary>
 
 {% if zh %}<p class="pub-legend"><sup>†</sup> 共同第一作者 · <sup>&#42;</sup> 通讯作者</p>{% else %}<p class="pub-legend"><sup>†</sup> Equal contribution · <sup>&#42;</sup> Corresponding author</p>{% endif %}
 
@@ -125,6 +137,38 @@
 **Bo Li**<sup>†</sup>, Taoyong Cui<sup>†</sup>, Bob Zhang<sup>&#42;</sup>, Mengran Li, Chengyang Zhang, Yang Zhang, Pheng Ann Heng, Wanli Ouyang, Zhenfei Yin<sup>&#42;</sup>, Yingcheng Wu<sup>&#42;</sup>, Ling Yang<sup>&#42;</sup>
 
 <span class="venue venue-preprint">arXiv</span> 2611.25476 (2026) &nbsp;·&nbsp; [{% if zh %}论文{% else %}Paper{% endif %}](https://arxiv.org/abs/2611.25476) &nbsp;·&nbsp; [{% if zh %}代码{% else %}Code{% endif %}](https://github.com/Gen-Verse/WeightCode) &nbsp;·&nbsp; [{% if zh %}数据{% else %}Data{% endif %}](https://huggingface.co/datasets/Boom5426/WeightCode) &nbsp;·&nbsp; [{% if include.lang == "zh" %}中文解读{% else %}Chinese overview{% endif %}](https://mp.weixin.qq.com/s/cfS8qTvAdV7k3qzXSdCqFA) &nbsp;·&nbsp; <button type="button" class="bibtex-btn" data-key="weightcode">BibTeX</button>
+
+</div>
+
+<h3 class="earlier-pubs">{% if zh %}早期工作 · 细胞定位{% else %}Earlier work on cell localization{% endif %}</h3>
+
+<div class="paper-box-text citation" id="mhfan" markdown="1">
+
+[Multi-scale hypergraph-based feature alignment network for cell localization (MHFAN)](https://doi.org/10.1016/j.patcog.2024.110260)
+
+**Bo Li**, Yong Zhang, Chengyang Zhang, Xinglin Piao, Yongli Hu, Baocai Yin
+
+<span class="venue venue-published">Pattern Recognition</span> 149, 110260 (2024) · [{% if zh %}代码{% else %}Code{% endif %}](https://github.com/Boom5426/MHFAN) · <button type="button" class="bibtex-btn" data-key="mhfan">BibTeX</button>
+
+</div>
+
+<div class="paper-box-text citation" id="edtm" markdown="1">
+
+[Exponential distance transform maps for cell localization (EDTM)](https://doi.org/10.1016/j.engappai.2024.107948)
+
+**Bo Li**, Jie Chen, Hang Yi, Min Feng, Yongquan Yang, Qikui Zhu, Hong Bu
+
+<span class="venue venue-published">Engineering Applications of Artificial Intelligence</span> 132, 107948 (2024) · [{% if zh %}代码{% else %}Code{% endif %}](https://github.com/Boom5426/MHFAN) · <button type="button" class="bibtex-btn" data-key="edtm">BibTeX</button>
+
+</div>
+
+<div class="paper-box-text citation" id="liteunet" markdown="1">
+
+[Lite-UNet: A lightweight and efficient network for cell localization](https://doi.org/10.1016/j.engappai.2023.107634)
+
+**Bo Li**, Yong Zhang, Yunhan Ren, Chengyang Zhang, Baocai Yin
+
+<span class="venue venue-published">Engineering Applications of Artificial Intelligence</span> 129, 107634 (2024) · [{% if zh %}代码{% else %}Code{% endif %}](https://github.com/Boom5426/Lite-UNet) · <button type="button" class="bibtex-btn" data-key="liteunet">BibTeX</button>
 
 </div>
 

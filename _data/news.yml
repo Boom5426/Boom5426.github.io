@@ -98,6 +98,6 @@
     毕业于<strong>北京工业大学</strong>，获评北京工业大学 Top 100 毕业生、北京市优秀毕业生。
 - date: "2024.03–06"
   en: >-
-    Published MHFAN, Lite-UNet, and EDTM across <a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320324000116"><em>Pattern Recognition</em></a> and <a href="https://www.sciencedirect.com/science/article/abs/pii/S0952197623018183"><em>EAAI</em></a>.
+    Our cell localization papers appeared in <em>Pattern Recognition</em> (<a href="https://doi.org/10.1016/j.patcog.2024.110260">MHFAN</a>) and <em>EAAI</em> (<a href="https://doi.org/10.1016/j.engappai.2023.107634">Lite-UNet</a> and <a href="https://doi.org/10.1016/j.engappai.2024.107948">EDTM</a>).
   zh: >-
-    MHFAN、Lite-UNet 和 EDTM 发表于 <a href="https://www.sciencedirect.com/science/article/abs/pii/S0031320324000116"><em>Pattern Recognition</em></a> 和 <a href="https://www.sciencedirect.com/science/article/abs/pii/S0952197623018183"><em>EAAI</em></a>。
+    三篇细胞定位论文分别发表于 <em>Pattern Recognition</em>（<a href="https://doi.org/10.1016/j.patcog.2024.110260">MHFAN</a>）和 <em>EAAI</em>（<a href="https://doi.org/10.1016/j.engappai.2023.107634">Lite-UNet</a>、<a href="https://doi.org/10.1016/j.engappai.2024.107948">EDTM</a>）。

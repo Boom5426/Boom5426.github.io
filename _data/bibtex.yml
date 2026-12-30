@@ -80,3 +80,36 @@ hggep: |-
     year      = {2024},
     doi       = {10.1093/bib/bbae500}
   }
+
+mhfan: |-
+  @article{li2024mhfan,
+    title     = {Multi-scale hypergraph-based feature alignment network for cell localization},
+    author    = {Li, Bo and Zhang, Yong and Zhang, Chengyang and Piao, Xinglin and Hu, Yongli and Yin, Baocai},
+    journal   = {Pattern Recognition},
+    volume    = {149},
+    pages     = {110260},
+    year      = {2024},
+    doi       = {10.1016/j.patcog.2024.110260}
+  }
+
+edtm: |-
+  @article{li2024edtm,
+    title     = {Exponential distance transform maps for cell localization},
+    author    = {Li, Bo and Chen, Jie and Yi, Hang and Feng, Min and Yang, Yongquan and Zhu, Qikui and Bu, Hong},
+    journal   = {Engineering Applications of Artificial Intelligence},
+    volume    = {132},
+    pages     = {107948},
+    year      = {2024},
+    doi       = {10.1016/j.engappai.2024.107948}
+  }
+
+liteunet: |-
+  @article{li2024liteunet,
+    title     = {{Lite-UNet}: A lightweight and efficient network for cell localization},
+    author    = {Li, Bo and Zhang, Yong and Ren, Yunhan and Zhang, Chengyang and Yin, Baocai},
+    journal   = {Engineering Applications of Artificial Intelligence},
+    volume    = {129},
+    pages     = {107634},
+    year      = {2024},
+    doi       = {10.1016/j.engappai.2023.107634}
+  }

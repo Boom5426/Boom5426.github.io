@@ -64,7 +64,7 @@ runs this refresh too. The profile id is set at the top of the script.
 ## Research and publications
 
 The shared publications include shows three research questions and links to related work.
-The expandable bibliography contains all eight selected works. Keep the paper links,
+The diagram uses the matching CV figure in each language, exported as 1200 and 2400 px WebP files under `images/cv-research-*`. The expandable bibliography contains the eight selected works and three earlier cell localization papers. Keep the paper links,
 author lists, publication status and BibTeX entries in sync across both languages.
 
 ## Dark mode

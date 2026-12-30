@@ -71,6 +71,7 @@
   // --- Lightbox: links to images (publication figures, WeChat QR) open in a dialog.
   var imageLinks = document.querySelectorAll('a[href$=".png"], a[href$=".jpg"], a[href$=".jpeg"], a[href$=".webp"], a[href$=".gif"]');
   if (imageLinks.length && typeof HTMLDialogElement === 'function') {
+    var chinese = document.documentElement.lang === 'zh-CN';
     var dialog = document.createElement('dialog');
     dialog.className = 'lightbox';
     dialog.innerHTML = '<button type="button" class="lightbox-close" aria-label="Close">×</button><img alt="">' +
@@ -78,6 +79,10 @@
     document.body.appendChild(dialog);
     var dialogImg = dialog.querySelector('img');
     var dialogLink = dialog.querySelector('.lightbox-open');
+    if (chinese) {
+      dialog.querySelector('.lightbox-close').setAttribute('aria-label', '关闭');
+      dialogLink.textContent = '查看原图 ↗';
+    }
     dialog.addEventListener('click', function (event) {
       if (event.target === dialog || event.target.classList.contains('lightbox-close') || event.target === dialogImg) {
         dialog.close();
@@ -89,10 +94,12 @@
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.button !== 0) { return; }
         event.preventDefault();
         var inner = link.querySelector('img');
+        dialog.classList.toggle('framework-zoom', link.classList.contains('framework-link'));
         dialogImg.src = link.href;
         dialogImg.alt = inner ? inner.alt : (link.getAttribute('aria-label') || link.textContent.trim());
         dialogLink.href = link.href;
         dialog.showModal();
+        dialog.scrollTo(0, 0);
       });
     });
   }

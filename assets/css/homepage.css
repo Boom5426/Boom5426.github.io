@@ -571,3 +571,18 @@ html { scroll-behavior: smooth; }
   .hero-actions > a:not(.link-btn) { display: none; }
   .page__content .hero-evidence { font-size: .84rem; }
 }
+
+.page__content .research-figure { margin: .9rem 0 .15rem; }
+.research-figure .framework-link { cursor: zoom-in; text-align: right; text-decoration: none; }
+.framework-link img { background: #fff; border-radius: .4rem; }
+.framework-link span { display: inline-block; font-size: .75em; color: var(--accent); }
+.reference-list .earlier-pubs { color: var(--ink); font-size: .95em; margin: 1.15rem 0 .2rem; }
+.lightbox.framework-zoom { width: min(96vw, 1680px); }
+.lightbox.framework-zoom img { width: 100%; object-fit: contain; cursor: zoom-out; }
+.lightbox.framework-zoom .lightbox-close { background: white; color: #253847; border-radius: 50%; width: 2rem; height: 2rem; }
+@media (max-width: 48em) {
+  .lightbox.framework-zoom { overflow-x: auto; }
+  .lightbox.framework-zoom img { width: 1050px; max-width: none; max-height: none; }
+  .lightbox.framework-zoom .lightbox-close { position: sticky; top: 0; left: calc(100% - 2rem); display: block; }
+  .lightbox.framework-zoom .lightbox-open { position: sticky; left: 0; }
+}
